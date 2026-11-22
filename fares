@@ -1,0 +1,120 @@
+{
+  "india": {
+    "countryName": "India",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "cities": {
+      "mumbai": {
+        "name": "Mumbai (MMR)",
+        "effectiveFrom": "2026-09-01",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 27,
+            "baseKm": 1.5,
+            "perKm": 18.22,
+            "roundedPerKm": 18,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": null,
+            "luggagePerBag": null
+          },
+          "taxi": {
+            "label": "Black & Yellow Taxi",
+            "baseFare": 33,
+            "baseKm": 1.5,
+            "perKm": 21.9,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": null,
+            "luggagePerBag": null
+          }
+        }
+      },
+      "bengaluru": {
+        "name": "Bengaluru",
+        "effectiveFrom": "2025-08-01",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 36,
+            "baseKm": 2,
+            "perKm": 18,
+            "nightMultiplier": 1.5,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": null,
+            "luggagePerBag": null
+          }
+        }
+      },
+      "chennai": {
+        "name": "Chennai (Tamil Nadu Notification)",
+        "effectiveFrom": "2026-10-27",
+        "notes": "Notified October 27, 2026; commencement date not specified in notice.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 50,
+            "baseKm": 1.8,
+            "perKm": 25,
+            "nightMultiplier": 1.5,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 1,
+            "luggagePerBag": null
+          }
+        }
+      },
+      "delhi": {
+        "name": "Delhi",
+        "effectiveFrom": "2023-01",
+        "notes": "January 2023 notified structure; separate 2025 CNG tariff card snippet shows ₹26 / ₹17.14.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 30,
+            "baseKm": 1.5,
+            "perKm": 11,
+            "nightMultiplier": 1.25,
+            "nightWindow": "23:00-05:00",
+            "waitingPerMin": 0.75,
+            "luggagePerBag": 10
+          },
+          "taxi": {
+            "label": "Taxi",
+            "baseFare": null,
+            "baseKm": null,
+            "perKm": null,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": null,
+            "luggagePerBag": null
+          }
+        }
+      }
+    }
+  },
+  "sriLanka": {
+    "countryName": "Sri Lanka",
+    "currency": "LKR",
+    "currencySymbol": "Rs",
+    "cities": {
+      "westernProvince": {
+        "name": "Western Province (Colombo, Gampaha, Kalutara)",
+        "effectiveFrom": "2026-03-23",
+        "notes": "Published by Western Province Road Passenger Transport Authority as a guide rate.",
+        "vehicles": {
+          "tuktuk": {
+            "label": "Tuk-Tuk (Three-Wheeler)",
+            "baseFare": 110,
+            "baseKm": 1,
+            "perKm": 90,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": null,
+            "luggagePerBag": null
+          }
+        }
+      }
+    }
+  }
+}
