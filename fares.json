@@ -3,10 +3,17 @@
     "countryName": "India",
     "currency": "INR",
     "currencySymbol": "₹",
+    "nationalHelpline": {
+      "name": "National Consumer Helpline (App Cabs: Uber/Ola/Rapido)",
+      "phone": "1915",
+      "whatsapp": "+918800001915",
+      "portal": "https://consumerhelpline.gov.in"
+    },
     "cities": {
       "mumbai": {
         "name": "Mumbai (MMR)",
         "effectiveFrom": "2026-09-01",
+        "notes": "MMRTA revised rates effective 1 Sep 2026; night surcharge applies 12:00 AM to 5:00 AM.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -14,26 +21,35 @@
             "baseKm": 1.5,
             "perKm": 18.22,
             "roundedPerKm": 18,
-            "nightMultiplier": null,
-            "nightWindow": null,
-            "waitingPerMin": null,
-            "luggagePerBag": null
+            "nightMultiplier": 1.25,
+            "nightWindow": "00:00-05:00",
+            "waitingPerMin": 1.82,
+            "luggagePerBag": 6
           },
           "taxi": {
             "label": "Black & Yellow Taxi",
             "baseFare": 33,
             "baseKm": 1.5,
             "perKm": 21.9,
-            "nightMultiplier": null,
-            "nightWindow": null,
-            "waitingPerMin": null,
-            "luggagePerBag": null
+            "nightMultiplier": 1.25,
+            "nightWindow": "00:00-05:00",
+            "waitingPerMin": 2.19,
+            "luggagePerBag": 6
           }
+        },
+        "helpline": {
+          "authority": "Mumbai Traffic Police & Maharashtra RTO",
+          "trafficPolicePhone": "022-24940303",
+          "trafficWhatsApp": "+918454999999",
+          "rtoTollFree": "1800-22-0110",
+          "emergency": "112",
+          "portal": "https://trafficpolicemumbai.maharashtra.gov.in"
         }
       },
       "bengaluru": {
         "name": "Bengaluru",
         "effectiveFrom": "2025-08-01",
+        "notes": "First 5 mins waiting free, then ₹10 per 15 mins. Luggage free up to 20 kg, ₹10 per extra 20 kg (max 50 kg).",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -42,15 +58,22 @@
             "perKm": 18,
             "nightMultiplier": 1.5,
             "nightWindow": "22:00-05:00",
-            "waitingPerMin": null,
-            "luggagePerBag": null
+            "waitingPerMin": 0.67,
+            "luggagePerBag": 10
           }
+        },
+        "helpline": {
+          "authority": "Karnataka Transport Dept & Bengaluru Traffic Police",
+          "transportTollFree": "1800-425-1616",
+          "trafficPolicePhone": "080-22868550",
+          "emergency": "112",
+          "app": "BTP ASTraM"
         }
       },
       "chennai": {
         "name": "Chennai (Tamil Nadu Notification)",
         "effectiveFrom": "2026-10-27",
-        "notes": "Notified October 27, 2026; commencement date not specified in notice.",
+        "notes": "Notified Oct 27, 2026 (first revision in 13 years); 6-month window given for meter recalibration, QR fare chart mandatory.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -62,12 +85,19 @@
             "waitingPerMin": 1,
             "luggagePerBag": null
           }
+        },
+        "helpline": {
+          "authority": "Tamil Nadu State Transport Authority & Chennai Traffic Police",
+          "transportTollFree": "1800-425-5430",
+          "trafficPolicePhone": "103",
+          "emergency": "112",
+          "portal": "https://tnsta.gov.in"
         }
       },
       "delhi": {
         "name": "Delhi",
-        "effectiveFrom": "2023-01",
-        "notes": "January 2023 notified structure; separate 2025 CNG tariff card snippet shows ₹26 / ₹17.14.",
+        "effectiveFrom": "2023-01-12",
+        "notes": "Delhi Transport Dept notified structure (Jan 2023). Waiting ₹30/hr (min 15 mins stay). Shopping bag/small suitcase free.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -76,19 +106,38 @@
             "perKm": 11,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
-            "waitingPerMin": 0.75,
+            "waitingPerMin": 0.5,
             "luggagePerBag": 10
           },
-          "taxi": {
-            "label": "Taxi",
-            "baseFare": null,
-            "baseKm": null,
-            "perKm": null,
-            "nightMultiplier": null,
-            "nightWindow": null,
-            "waitingPerMin": null,
-            "luggagePerBag": null
+          "taxiNonAc": {
+            "label": "Black & Yellow Taxi (Non-AC)",
+            "baseFare": 40,
+            "baseKm": 1,
+            "perKm": 17,
+            "nightMultiplier": 1.25,
+            "nightWindow": "23:00-05:00",
+            "waitingPerMin": 0.5,
+            "luggagePerBag": 15
+          },
+          "taxiAc": {
+            "label": "Black & Yellow Taxi (AC)",
+            "baseFare": 40,
+            "baseKm": 1,
+            "perKm": 20,
+            "nightMultiplier": 1.25,
+            "nightWindow": "23:00-05:00",
+            "waitingPerMin": 0.5,
+            "luggagePerBag": 15
           }
+        },
+        "helpline": {
+          "authority": "Delhi Traffic Police & Transport Department",
+          "trafficHelpline": "1095",
+          "trafficLandline": "011-25844444",
+          "trafficWhatsApp": "+918750871493",
+          "transportComplaintPhone": "011-42400400",
+          "emergency": "112",
+          "portal": "https://traffic.delhipolice.gov.in"
         }
       }
     }
@@ -101,7 +150,7 @@
       "westernProvince": {
         "name": "Western Province (Colombo, Gampaha, Kalutara)",
         "effectiveFrom": "2026-03-23",
-        "notes": "Published by Western Province Road Passenger Transport Authority as a guide rate.",
+        "notes": "Published by Western Province Road Passenger Transport Authority (RPTAWP) effective March 24, 2026.",
         "vehicles": {
           "tuktuk": {
             "label": "Tuk-Tuk (Three-Wheeler)",
@@ -113,6 +162,14 @@
             "waitingPerMin": null,
             "luggagePerBag": null
           }
+        },
+        "helpline": {
+          "authority": "Western Province Road Passenger Transport Authority (RPTAWP)",
+          "phone": "+94112871353",
+          "altPhone": "+94115557554",
+          "ministryPhone": "+94112187200",
+          "email": "pro@rpta.wp.gov.lk",
+          "portal": "https://www.rpta.wp.gov.lk"
         }
       }
     }
