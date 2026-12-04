@@ -3,8 +3,9 @@
     "countryName": "India",
     "currency": "INR",
     "currencySymbol": "₹",
+    "distanceUnit": "km",
     "nationalHelpline": {
-      "name": "National Consumer Helpline (App Cabs: Uber/Ola/Rapido)",
+      "name": "National Consumer Helpline (App Cabs & Transit)",
       "phone": "1915",
       "whatsapp": "+918800001915",
       "portal": "https://consumerhelpline.gov.in"
@@ -13,131 +14,145 @@
       "mumbai": {
         "name": "Mumbai (MMR)",
         "effectiveFrom": "2026-09-01",
-        "notes": "MMRTA revised rates effective 1 Sep 2026; night surcharge applies 12:00 AM to 5:00 AM.",
+        "notes": "MMRTA revised rates; night surcharge applies 12:00 AM to 5:00 AM.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
             "baseFare": 27,
-            "baseKm": 1.5,
-            "perKm": 18.22,
-            "roundedPerKm": 18,
+            "baseDistance": 1.5,
+            "perUnitRate": 18.22,
             "nightMultiplier": 1.25,
             "nightWindow": "00:00-05:00",
             "waitingPerMin": 1.82,
-            "luggagePerBag": 6
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 6,
+            "airportOrTollSurcharge": null
           },
           "taxi": {
             "label": "Black & Yellow Taxi",
             "baseFare": 33,
-            "baseKm": 1.5,
-            "perKm": 21.9,
+            "baseDistance": 1.5,
+            "perUnitRate": 21.9,
             "nightMultiplier": 1.25,
             "nightWindow": "00:00-05:00",
             "waitingPerMin": 2.19,
-            "luggagePerBag": 6
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 6,
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
           "authority": "Mumbai Traffic Police & Maharashtra RTO",
-          "trafficPolicePhone": "022-24940303",
-          "trafficWhatsApp": "+918454999999",
-          "rtoTollFree": "1800-22-0110",
+          "phone": "022-24940303",
+          "whatsapp": "+918454999999",
+          "tollFree": "1800-22-0110",
           "emergency": "112",
-          "portal": "https://rrr.ind.in/"
-        }
-      },
-      "bengaluru": {
-        "name": "Bengaluru",
-        "effectiveFrom": "2025-08-01",
-        "notes": "First 5 mins waiting free, then ₹10 per 15 mins. Luggage free up to 20 kg, ₹10 per extra 20 kg (max 50 kg).",
-        "vehicles": {
-          "auto": {
-            "label": "Auto Rickshaw",
-            "baseFare": 36,
-            "baseKm": 2,
-            "perKm": 18,
-            "nightMultiplier": 1.5,
-            "nightWindow": "22:00-05:00",
-            "waitingPerMin": 0.67,
-            "luggagePerBag": 10
-          }
-        },
-        "helpline": {
-          "authority": "Karnataka Transport Dept & Bengaluru Traffic Police",
-          "transportTollFree": "1800-425-1616",
-          "trafficPolicePhone": "080-22868550",
-          "emergency": "112",
-          "app": "BTP ASTraM"
-        }
-      },
-      "chennai": {
-        "name": "Chennai (Tamil Nadu Notification)",
-        "effectiveFrom": "2026-10-27",
-        "notes": "Notified Oct 27, 2026 (first revision in 13 years); 6-month window given for meter recalibration, QR fare chart mandatory.",
-        "vehicles": {
-          "auto": {
-            "label": "Auto Rickshaw",
-            "baseFare": 50,
-            "baseKm": 1.8,
-            "perKm": 25,
-            "nightMultiplier": 1.5,
-            "nightWindow": "22:00-05:00",
-            "waitingPerMin": 1,
-            "luggagePerBag": null
-          }
-        },
-        "helpline": {
-          "authority": "Tamil Nadu State Transport Authority & Chennai Traffic Police",
-          "transportTollFree": "1800-425-5430",
-          "trafficPolicePhone": "103",
-          "emergency": "112",
-          "portal": "https://tnsta.gov.in"
+          "portal": "https://trafficpolicemumbai.maharashtra.gov.in"
         }
       },
       "delhi": {
         "name": "Delhi",
         "effectiveFrom": "2023-01-12",
-        "notes": "Delhi Transport Dept notified structure (Jan 2023). Waiting ₹30/hr (min 15 mins stay). Shopping bag/small suitcase free.",
+        "notes": "Delhi Transport Dept notified tariff; waiting ₹30/hr after 15 mins.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
             "baseFare": 30,
-            "baseKm": 1.5,
-            "perKm": 11,
+            "baseDistance": 1.5,
+            "perUnitRate": 11,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
             "waitingPerMin": 0.5,
-            "luggagePerBag": 10
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 10,
+            "airportOrTollSurcharge": null
           },
           "taxiNonAc": {
             "label": "Black & Yellow Taxi (Non-AC)",
             "baseFare": 40,
-            "baseKm": 1,
-            "perKm": 17,
+            "baseDistance": 1,
+            "perUnitRate": 17,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
             "waitingPerMin": 0.5,
-            "luggagePerBag": 15
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 15,
+            "airportOrTollSurcharge": null
           },
           "taxiAc": {
             "label": "Black & Yellow Taxi (AC)",
             "baseFare": 40,
-            "baseKm": 1,
-            "perKm": 20,
+            "baseDistance": 1,
+            "perUnitRate": 20,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
             "waitingPerMin": 0.5,
-            "luggagePerBag": 15
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 15,
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
           "authority": "Delhi Traffic Police & Transport Department",
-          "trafficHelpline": "1095",
-          "trafficLandline": "011-25844444",
-          "trafficWhatsApp": "+918750871493",
-          "transportComplaintPhone": "011-42400400",
+          "phone": "1095",
+          "whatsapp": "+918750871493",
+          "tollFree": "011-42400400",
           "emergency": "112",
           "portal": "https://traffic.delhipolice.gov.in"
+        }
+      },
+      "bengaluru": {
+        "name": "Bengaluru",
+        "effectiveFrom": "2025-08-01",
+        "notes": "First 5 mins waiting free, then ₹10 per 15 mins; luggage free up to 20 kg.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 36,
+            "baseDistance": 2,
+            "perUnitRate": 18,
+            "nightMultiplier": 1.5,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 0.67,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 10,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Karnataka Transport Dept & Bengaluru Traffic Police",
+          "phone": "080-22868550",
+          "whatsapp": null,
+          "tollFree": "1800-425-1616",
+          "emergency": "112",
+          "portal": "https://btp.gov.in"
+        }
+      },
+      "chennai": {
+        "name": "Chennai",
+        "effectiveFrom": "2026-10-27",
+        "notes": "Tamil Nadu Govt gazette notification; QR fare chart mandatory.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 50,
+            "baseDistance": 1.8,
+            "perUnitRate": 25,
+            "nightMultiplier": 1.5,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 1,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Tamil Nadu State Transport Authority",
+          "phone": "103",
+          "whatsapp": null,
+          "tollFree": "1800-425-5430",
+          "emergency": "112",
+          "portal": "https://tnsta.gov.in"
         }
       }
     }
@@ -146,30 +161,313 @@
     "countryName": "Sri Lanka",
     "currency": "LKR",
     "currencySymbol": "Rs",
+    "distanceUnit": "km",
     "cities": {
       "westernProvince": {
-        "name": "Western Province (Colombo, Gampaha, Kalutara)",
+        "name": "Colombo / Western Province",
         "effectiveFrom": "2026-03-23",
-        "notes": "Published by Western Province Road Passenger Transport Authority (RPTAWP) effective March 24, 2026.",
+        "notes": "Regulated by Western Province Road Passenger Transport Authority (RPTAWP).",
         "vehicles": {
           "tuktuk": {
             "label": "Tuk-Tuk (Three-Wheeler)",
             "baseFare": 110,
-            "baseKm": 1,
-            "perKm": 90,
+            "baseDistance": 1,
+            "perUnitRate": 90,
             "nightMultiplier": null,
             "nightWindow": null,
             "waitingPerMin": null,
-            "luggagePerBag": null
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
-          "authority": "Western Province Road Passenger Transport Authority (RPTAWP)",
+          "authority": "Western Province Road Passenger Transport Authority",
           "phone": "+94112871353",
-          "altPhone": "+94115557554",
-          "ministryPhone": "+94112187200",
-          "email": "pro@rpta.wp.gov.lk",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "119",
           "portal": "https://www.rpta.wp.gov.lk"
+        }
+      }
+    }
+  },
+  "bangladesh": {
+    "countryName": "Bangladesh",
+    "currency": "BDT",
+    "currencySymbol": "৳",
+    "distanceUnit": "km",
+    "cities": {
+      "dhaka": {
+        "name": "Dhaka",
+        "effectiveFrom": "2015-11-01",
+        "notes": "BRTA official CNG auto-rickshaw meter tariff (base 2 km + per km + waiting).",
+        "vehicles": {
+          "cngAuto": {
+            "label": "CNG Auto Rickshaw",
+            "baseFare": 40,
+            "baseDistance": 2,
+            "perUnitRate": 12,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": 2,
+            "slowTrafficPerMin": 2,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Bangladesh Road Transport Authority (BRTA)",
+          "phone": "16107",
+          "whatsapp": null,
+          "tollFree": "16107",
+          "emergency": "999",
+          "portal": "https://brta.gov.bd"
+        }
+      }
+    }
+  },
+  "uae": {
+    "countryName": "United Arab Emirates",
+    "currency": "AED",
+    "currencySymbol": "AED",
+    "distanceUnit": "km",
+    "cities": {
+      "dubai": {
+        "name": "Dubai",
+        "effectiveFrom": "2024-01-01",
+        "notes": "RTA regulated meters; flag-down is AED 5 (day) / AED 5.5 (night 10 PM-6 AM), AED 12 minimum fare; Salik toll AED 4-6 extra.",
+        "vehicles": {
+          "taxi": {
+            "label": "RTA Standard Taxi",
+            "baseFare": 5,
+            "baseDistance": 0,
+            "perUnitRate": 2.19,
+            "nightMultiplier": 1.0,
+            "nightWindow": "22:00-06:00",
+            "waitingPerMin": 0.5,
+            "slowTrafficPerMin": 0.5,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": 25
+          }
+        },
+        "helpline": {
+          "authority": "Roads and Transport Authority (RTA Dubai)",
+          "phone": "8009090",
+          "whatsapp": "+971588009090",
+          "tollFree": "8009090",
+          "emergency": "999",
+          "portal": "https://www.rta.ae"
+        }
+      }
+    }
+  },
+  "singapore": {
+    "countryName": "Singapore",
+    "currency": "SGD",
+    "currencySymbol": "S$",
+    "distanceUnit": "km",
+    "cities": {
+      "singaporeCity": {
+        "name": "Singapore",
+        "effectiveFrom": "2024-01-01",
+        "notes": "LTA regulated fare structure; +25% peak hour surcharge (6-9:30 AM & 5-11:59 PM) and +50% late-night surcharge (12-6 AM).",
+        "vehicles": {
+          "standardTaxi": {
+            "label": "Standard Metered Taxi",
+            "baseFare": 4.4,
+            "baseDistance": 1,
+            "perUnitRate": 0.65,
+            "nightMultiplier": 1.5,
+            "nightWindow": "00:00-05:59",
+            "waitingPerMin": 0.35,
+            "slowTrafficPerMin": 0.35,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": 6
+          }
+        },
+        "helpline": {
+          "authority": "Land Transport Authority (LTA Singapore)",
+          "phone": "1800-225-5582",
+          "whatsapp": null,
+          "tollFree": "1800-225-5582",
+          "emergency": "999",
+          "portal": "https://www.lta.gov.sg"
+        }
+      }
+    }
+  },
+  "thailand": {
+    "countryName": "Thailand",
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "distanceUnit": "km",
+    "cities": {
+      "bangkok": {
+        "name": "Bangkok",
+        "effectiveFrom": "2023-01-13",
+        "notes": "Department of Land Transport (DLT) official taxi meter rate (slab-based: 6.50 THB/km for 1-10 km, rising on longer distances).",
+        "vehicles": {
+          "taxi": {
+            "label": "Metered Public Taxi",
+            "baseFare": 35,
+            "baseDistance": 1,
+            "perUnitRate": 6.5,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": 3,
+            "slowTrafficPerMin": 3,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": 50
+          }
+        },
+        "helpline": {
+          "authority": "Department of Land Transport (DLT Thailand)",
+          "phone": "1584",
+          "whatsapp": null,
+          "tollFree": "1584",
+          "emergency": "191",
+          "portal": "https://www.dlt.go.th"
+        }
+      }
+    }
+  },
+  "japan": {
+    "countryName": "Japan",
+    "currency": "JPY",
+    "currencySymbol": "¥",
+    "distanceUnit": "km",
+    "cities": {
+      "tokyo": {
+        "name": "Tokyo (23 Wards)",
+        "effectiveFrom": "2022-11-14",
+        "notes": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT) tariff: ¥500 for first 1.096 km, then ¥100 per 255m (~¥392/km); +20% night surcharge.",
+        "vehicles": {
+          "taxi": {
+            "label": "Standard Tokyo Taxi",
+            "baseFare": 500,
+            "baseDistance": 1.096,
+            "perUnitRate": 392,
+            "nightMultiplier": 1.2,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 63,
+            "slowTrafficPerMin": 63,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Tokyo Taxi Center",
+          "phone": "+81-3-3648-0300",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "110",
+          "portal": "https://www.tokyo-tc.or.jp"
+        }
+      }
+    }
+  },
+  "unitedKingdom": {
+    "countryName": "United Kingdom",
+    "currency": "GBP",
+    "currencySymbol": "£",
+    "distanceUnit": "mile",
+    "cities": {
+      "london": {
+        "name": "London",
+        "effectiveFrom": "2024-04-06",
+        "notes": "Transport for London (TfL) Black Cab Tariff 1 (Mon-Fri 05:00-20:00); Tariff 2 & 3 apply evenings/weekends/nights.",
+        "vehicles": {
+          "blackCab": {
+            "label": "London Black Cab (Hackney Carriage)",
+            "baseFare": 3.8,
+            "baseDistance": 0.15,
+            "perUnitRate": 3.4,
+            "nightMultiplier": 1.25,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 0.65,
+            "slowTrafficPerMin": 0.65,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": 3.6
+          }
+        },
+        "helpline": {
+          "authority": "Transport for London (TfL Taxi & Private Hire)",
+          "phone": "0343-222-4000",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "999",
+          "portal": "https://tfl.gov.uk/modes/taxis-and-minicabs"
+        }
+      }
+    }
+  },
+  "unitedStates": {
+    "countryName": "United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "distanceUnit": "mile",
+    "cities": {
+      "newYorkCity": {
+        "name": "New York City",
+        "effectiveFrom": "2022-12-19",
+        "notes": "NYC TLC Yellow Cab rate: $3.00 initial charge + $0.70 per 1/5 mile ($3.50/mile) + $0.70/min slow traffic/waiting + $1.00 overnight surcharge (8 PM-6 AM).",
+        "vehicles": {
+          "yellowCab": {
+            "label": "NYC Yellow Medallion Cab",
+            "baseFare": 3.0,
+            "baseDistance": 0.2,
+            "perUnitRate": 3.5,
+            "nightMultiplier": 1.0,
+            "nightWindow": "20:00-06:00",
+            "waitingPerMin": 0.7,
+            "slowTrafficPerMin": 0.7,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": 5.0
+          }
+        },
+        "helpline": {
+          "authority": "NYC Taxi & Limousine Commission (TLC)",
+          "phone": "311",
+          "whatsapp": null,
+          "tollFree": "212-639-9675",
+          "emergency": "911",
+          "portal": "https://www.nyc.gov/site/tlc"
+        }
+      }
+    }
+  },
+  "germany": {
+    "countryName": "Germany",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "distanceUnit": "km",
+    "cities": {
+      "berlin": {
+        "name": "Berlin",
+        "effectiveFrom": "2022-07-01",
+        "notes": "Berlin Senate regulated Taxitarif: €4.30 base + €2.80/km (up to 7 km, then €2.10/km); €1.50 per large suitcase.",
+        "vehicles": {
+          "taxi": {
+            "label": "Regulated Berlin Taxi",
+            "baseFare": 4.3,
+            "baseDistance": 0,
+            "perUnitRate": 2.8,
+            "nightMultiplier": 1.0,
+            "nightWindow": null,
+            "waitingPerMin": 0.65,
+            "slowTrafficPerMin": 0.65,
+            "luggagePerBag": 1.5,
+            "airportOrTollSurcharge": 1.5
+          }
+        },
+        "helpline": {
+          "authority": "LABO Berlin (Landesamt für Bürger- und Ordnungsangelegenheiten)",
+          "phone": "+49-30-90269-0",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "110",
+          "portal": "https://www.berlin.de/labo"
         }
       }
     }
