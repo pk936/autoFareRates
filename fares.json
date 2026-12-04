@@ -26,7 +26,10 @@
             "waitingPerMin": 1.82,
             "slowTrafficPerMin": null,
             "luggagePerBag": 6,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           },
           "taxi": {
             "label": "Black & Yellow Taxi",
@@ -38,7 +41,10 @@
             "waitingPerMin": 2.19,
             "slowTrafficPerMin": null,
             "luggagePerBag": 6,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -65,7 +71,10 @@
             "waitingPerMin": 0.5,
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           },
           "taxiNonAc": {
             "label": "Black & Yellow Taxi (Non-AC)",
@@ -77,7 +86,10 @@
             "waitingPerMin": 0.5,
             "slowTrafficPerMin": null,
             "luggagePerBag": 15,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           },
           "taxiAc": {
             "label": "Black & Yellow Taxi (AC)",
@@ -89,7 +101,10 @@
             "waitingPerMin": 0.5,
             "slowTrafficPerMin": null,
             "luggagePerBag": 15,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -116,7 +131,10 @@
             "waitingPerMin": 0.67,
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -143,7 +161,10 @@
             "waitingPerMin": 1,
             "slowTrafficPerMin": null,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -178,7 +199,10 @@
             "waitingPerMin": null,
             "slowTrafficPerMin": null,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -213,7 +237,10 @@
             "waitingPerMin": 2,
             "slowTrafficPerMin": 2,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -248,7 +275,10 @@
             "waitingPerMin": 0.5,
             "slowTrafficPerMin": 0.5,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 25
+            "airportOrTollSurcharge": 25,
+            "nightFlatSurcharge": 0.5,
+            "minimumFare": 12,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -283,7 +313,19 @@
             "waitingPerMin": 0.35,
             "slowTrafficPerMin": 0.35,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 6
+            "airportOrTollSurcharge": 6,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": [
+              {
+                "upTo": 10,
+                "perUnitRate": 0.65
+              },
+              {
+                "upTo": null,
+                "perUnitRate": 0.7428571428571429
+              }
+            ]
           }
         },
         "helpline": {
@@ -318,7 +360,10 @@
             "waitingPerMin": 3,
             "slowTrafficPerMin": 3,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 50
+            "airportOrTollSurcharge": 50,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -353,7 +398,10 @@
             "waitingPerMin": 63,
             "slowTrafficPerMin": 63,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null
+            "airportOrTollSurcharge": null,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -388,7 +436,10 @@
             "waitingPerMin": 0.65,
             "slowTrafficPerMin": 0.65,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 3.6
+            "airportOrTollSurcharge": 3.6,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -423,7 +474,10 @@
             "waitingPerMin": 0.7,
             "slowTrafficPerMin": 0.7,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 5.0
+            "airportOrTollSurcharge": 5.0,
+            "nightFlatSurcharge": 1,
+            "minimumFare": null,
+            "distanceSlabs": null
           }
         },
         "helpline": {
@@ -458,7 +512,23 @@
             "waitingPerMin": 0.65,
             "slowTrafficPerMin": 0.65,
             "luggagePerBag": 1.5,
-            "airportOrTollSurcharge": 1.5
+            "airportOrTollSurcharge": 1.5,
+            "nightFlatSurcharge": 0,
+            "minimumFare": null,
+            "distanceSlabs": [
+              {
+                "upTo": 3,
+                "perUnitRate": 2.8
+              },
+              {
+                "upTo": 7,
+                "perUnitRate": 2.6
+              },
+              {
+                "upTo": null,
+                "perUnitRate": 2.1
+              }
+            ]
           }
         },
         "helpline": {
