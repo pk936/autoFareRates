@@ -26,10 +26,7 @@
             "waitingPerMin": 1.82,
             "slowTrafficPerMin": null,
             "luggagePerBag": 6,
-            "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null
           },
           "taxi": {
             "label": "Black & Yellow Taxi",
@@ -41,10 +38,7 @@
             "waitingPerMin": 2.19,
             "slowTrafficPerMin": null,
             "luggagePerBag": 6,
-            "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
@@ -59,7 +53,7 @@
       "delhi": {
         "name": "Delhi",
         "effectiveFrom": "2023-01-12",
-        "notes": "Delhi Transport Dept notified tariff; waiting ₹30/hr after 15 mins.",
+        "notes": "Delhi Transport Department January 2023 tariff: waiting/slow traffic charged per qualifying minute (below 1 km in 10 minutes); no 15-minute free period in the 2023 notification.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -68,13 +62,11 @@
             "perUnitRate": 11,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
-            "waitingPerMin": 0.5,
+            "waitingPerMin": 0.75,
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
             "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "waitingFreeMinutes": 0
           },
           "taxiNonAc": {
             "label": "Black & Yellow Taxi (Non-AC)",
@@ -83,13 +75,11 @@
             "perUnitRate": 17,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
-            "waitingPerMin": 0.5,
+            "waitingPerMin": 1,
             "slowTrafficPerMin": null,
             "luggagePerBag": 15,
             "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "waitingFreeMinutes": 0
           },
           "taxiAc": {
             "label": "Black & Yellow Taxi (AC)",
@@ -98,13 +88,11 @@
             "perUnitRate": 20,
             "nightMultiplier": 1.25,
             "nightWindow": "23:00-05:00",
-            "waitingPerMin": 0.5,
+            "waitingPerMin": 1,
             "slowTrafficPerMin": null,
             "luggagePerBag": 15,
             "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "waitingFreeMinutes": 0
           }
         },
         "helpline": {
@@ -132,9 +120,7 @@
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
             "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "waitingFreeMinutes": 5
           }
         },
         "helpline": {
@@ -161,10 +147,7 @@
             "waitingPerMin": 1,
             "slowTrafficPerMin": null,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
@@ -176,7 +159,8 @@
           "portal": "https://tnsta.gov.in"
         }
       }
-    }
+    },
+    "currencyDecimals": 0
   },
   "sriLanka": {
     "countryName": "Sri Lanka",
@@ -199,10 +183,7 @@
             "waitingPerMin": null,
             "slowTrafficPerMin": null,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
@@ -214,7 +195,8 @@
           "portal": "https://www.rpta.wp.gov.lk"
         }
       }
-    }
+    },
+    "currencyDecimals": 0
   },
   "bangladesh": {
     "countryName": "Bangladesh",
@@ -237,10 +219,7 @@
             "waitingPerMin": 2,
             "slowTrafficPerMin": 2,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
@@ -252,7 +231,8 @@
           "portal": "https://brta.gov.bd"
         }
       }
-    }
+    },
+    "currencyDecimals": 0
   },
   "uae": {
     "countryName": "United Arab Emirates",
@@ -263,22 +243,21 @@
       "dubai": {
         "name": "Dubai",
         "effectiveFrom": "2024-01-01",
-        "notes": "RTA regulated meters; flag-down is AED 5 (day) / AED 5.5 (night 10 PM-6 AM), AED 12 minimum fare; Salik toll AED 4-6 extra.",
+        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.50 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; per-km rate adjusts with fuel prices (~AED 2.19-2.45/km). Airport pickup has a separate starting fare (AED 20 standard / AED 25 van); Salik tolls (AED 4-6) apply separately.",
         "vehicles": {
           "taxi": {
             "label": "RTA Standard Taxi",
             "baseFare": 5,
             "baseDistance": 0,
-            "perUnitRate": 2.19,
-            "nightMultiplier": 1.0,
+            "perUnitRate": 2.23,
+            "nightMultiplier": 1,
             "nightWindow": "22:00-06:00",
             "waitingPerMin": 0.5,
             "slowTrafficPerMin": 0.5,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 25,
-            "nightFlatSurcharge": 0.5,
+            "airportOrTollSurcharge": null,
             "minimumFare": 12,
-            "distanceSlabs": null
+            "nightFlatSurcharge": 0.5
           }
         },
         "helpline": {
@@ -290,7 +269,8 @@
           "portal": "https://www.rta.ae"
         }
       }
-    }
+    },
+    "currencyDecimals": 2
   },
   "singapore": {
     "countryName": "Singapore",
@@ -301,31 +281,89 @@
       "singaporeCity": {
         "name": "Singapore",
         "effectiveFrom": "2024-01-01",
-        "notes": "LTA regulated fare structure; +25% peak hour surcharge (6-9:30 AM & 5-11:59 PM) and +50% late-night surcharge (12-6 AM).",
+        "notes": "Indicative ComfortDelGro hybrid metered taxi estimate; temporary SGD 0.27 distance/time increments apply through 28 February 2027. Peak periods, ERP tolls, and airport charges (S$6-S$8) vary by operator, day, and time.",
         "vehicles": {
           "standardTaxi": {
             "label": "Standard Metered Taxi",
-            "baseFare": 4.4,
+            "baseFare": 4.6,
             "baseDistance": 1,
-            "perUnitRate": 0.65,
+            "perUnitRate": 0.675,
             "nightMultiplier": 1.5,
             "nightWindow": "00:00-05:59",
-            "waitingPerMin": 0.35,
+            "waitingPerMin": 0.36,
             "slowTrafficPerMin": 0.35,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 6,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "lateNight",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "timeWindow": "00:00-05:59",
+                "multiplier": 1.5
+              },
+              {
+                "id": "peak_morning",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "multiplier": 1.25,
+                "timeWindow": "06:00-09:29"
+              },
+              {
+                "id": "peak_evening",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "multiplier": 1.25,
+                "timeWindow": "17:00-23:59"
+              },
+              {
+                "id": "standard",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "default": true,
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "changiAirport",
+                "label": "Changi Airport",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "erpToll",
+                "label": "ERP / Road Toll",
+                "type": "flat",
+                "amount": null,
+                "optional": true
+              }
+            ],
             "distanceSlabs": [
               {
                 "upTo": 10,
-                "perUnitRate": 0.65
+                "perUnitRate": 0.675
               },
               {
                 "upTo": null,
-                "perUnitRate": 0.7428571428571429
+                "perUnitRate": 0.771429
               }
-            ]
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": 10,
+                "distanceKm": 0.4,
+                "amount": 0.27
+              },
+              {
+                "upTo": null,
+                "distanceKm": 0.35,
+                "amount": 0.27
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 45,
+              "amount": 0.27
+            },
+            "currency": "SGD",
+            "currencyDecimals": 2
           }
         },
         "helpline": {
@@ -337,7 +375,8 @@
           "portal": "https://www.lta.gov.sg"
         }
       }
-    }
+    },
+    "currencyDecimals": 2
   },
   "thailand": {
     "countryName": "Thailand",
@@ -361,9 +400,32 @@
             "slowTrafficPerMin": 3,
             "luggagePerBag": null,
             "airportOrTollSurcharge": 50,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "distanceSlabs": [
+              {
+                "upTo": 10,
+                "perUnitRate": 6.5
+              },
+              {
+                "upTo": 20,
+                "perUnitRate": 7
+              },
+              {
+                "upTo": 40,
+                "perUnitRate": 8
+              },
+              {
+                "upTo": 60,
+                "perUnitRate": 8.5
+              },
+              {
+                "upTo": 80,
+                "perUnitRate": 9
+              },
+              {
+                "upTo": null,
+                "perUnitRate": 10.5
+              }
+            ]
           }
         },
         "helpline": {
@@ -375,7 +437,8 @@
           "portal": "https://www.dlt.go.th"
         }
       }
-    }
+    },
+    "currencyDecimals": 0
   },
   "japan": {
     "countryName": "Japan",
@@ -385,23 +448,33 @@
     "cities": {
       "tokyo": {
         "name": "Tokyo (23 Wards)",
-        "effectiveFrom": "2022-11-14",
-        "notes": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT) tariff: ¥500 for first 1.096 km, then ¥100 per 255m (~¥392/km); +20% night surcharge.",
+        "effectiveFrom": "2026-04-20",
+        "notes": "MLIT / Kanto Transport Bureau tariff revised 20 April 2026: ¥500 for first 1.0 km, then ¥100 per 232m (~¥431.03/km), ¥100 per 85s waiting/slow traffic (~¥70.59/min), plus 20% night surcharge (22:00-05:00).",
         "vehicles": {
           "taxi": {
             "label": "Standard Tokyo Taxi",
             "baseFare": 500,
-            "baseDistance": 1.096,
-            "perUnitRate": 392,
+            "baseDistance": 1,
+            "perUnitRate": 431.034483,
             "nightMultiplier": 1.2,
             "nightWindow": "22:00-05:00",
-            "waitingPerMin": 63,
-            "slowTrafficPerMin": 63,
+            "waitingPerMin": 70.59,
+            "slowTrafficPerMin": 70.59,
             "luggagePerBag": null,
             "airportOrTollSurcharge": null,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distanceKm": 0.232,
+                "amount": 100
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 85,
+              "amount": 100
+            },
+            "currency": "JPY",
+            "currencyDecimals": 0
           }
         },
         "helpline": {
@@ -413,7 +486,8 @@
           "portal": "https://www.tokyo-tc.or.jp"
         }
       }
-    }
+    },
+    "currencyDecimals": 0
   },
   "unitedKingdom": {
     "countryName": "United Kingdom",
@@ -423,12 +497,12 @@
     "cities": {
       "london": {
         "name": "London",
-        "effectiveFrom": "2024-04-06",
-        "notes": "Transport for London (TfL) Black Cab Tariff 1 (Mon-Fri 05:00-20:00); Tariff 2 & 3 apply evenings/weekends/nights.",
+        "effectiveFrom": "2026-04-25",
+        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1 (Mon-Fri 05:00-20:00), Tariff 2 & 3 apply evenings/weekends/nights. Heathrow taxi-rank pickup is £1.60; terminal drop-off charges (£6.00) apply where applicable.",
         "vehicles": {
           "blackCab": {
             "label": "London Black Cab (Hackney Carriage)",
-            "baseFare": 3.8,
+            "baseFare": 4.4,
             "baseDistance": 0.15,
             "perUnitRate": 3.4,
             "nightMultiplier": 1.25,
@@ -436,10 +510,57 @@
             "waitingPerMin": 0.65,
             "slowTrafficPerMin": 0.65,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 3.6,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null,
+            "minimumFare": 4.4,
+            "tariffs": [
+              {
+                "id": "tariff3",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "timeWindow": "22:00-04:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "tariff2",
+                "days": ["sat", "sun"],
+                "timeWindow": "05:00-21:59",
+                "multiplier": 1.15
+              },
+              {
+                "id": "tariff2_weekday",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "20:00-21:59",
+                "multiplier": 1.15
+              },
+              {
+                "id": "tariff1",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "05:00-19:59",
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "heathrowRank",
+                "label": "Heathrow airport taxi-rank pickup",
+                "type": "flat",
+                "amount": 1.6,
+                "optional": true
+              },
+              {
+                "id": "heathrowDrop",
+                "label": "Heathrow terminal drop-off (if applicable)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "londonCityDrop",
+                "label": "London City Airport terminal drop-off (if applicable)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              }
+            ]
           }
         },
         "helpline": {
@@ -451,7 +572,8 @@
           "portal": "https://tfl.gov.uk/modes/taxis-and-minicabs"
         }
       }
-    }
+    },
+    "currencyDecimals": 2
   },
   "unitedStates": {
     "countryName": "United States",
@@ -462,22 +584,83 @@
       "newYorkCity": {
         "name": "New York City",
         "effectiveFrom": "2022-12-19",
-        "notes": "NYC TLC Yellow Cab rate: $3.00 initial charge + $0.70 per 1/5 mile ($3.50/mile) + $0.70/min slow traffic/waiting + $1.00 overnight surcharge (8 PM-6 AM).",
+        "notes": "NYC TLC Yellow Cab rate: $3.00 initial charge + $0.70 per 1/5 mile ($3.50/mile) + $0.70/min slow traffic/waiting + $1.00 overnight surcharge (8 PM-6 AM) + $2.50 weekday rush hour (4-8 PM, excluding holidays). Manhattan congestion fees apply on eligible trips.",
         "vehicles": {
           "yellowCab": {
             "label": "NYC Yellow Medallion Cab",
-            "baseFare": 3.0,
+            "baseFare": 3,
             "baseDistance": 0.2,
             "perUnitRate": 3.5,
-            "nightMultiplier": 1.0,
+            "nightMultiplier": 1,
             "nightWindow": "20:00-06:00",
             "waitingPerMin": 0.7,
             "slowTrafficPerMin": 0.7,
             "luggagePerBag": null,
-            "airportOrTollSurcharge": 5.0,
-            "nightFlatSurcharge": 1,
-            "minimumFare": null,
-            "distanceSlabs": null
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "overnight",
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "timeWindow": "20:00-05:59",
+                "flatAdd": 1
+              },
+              {
+                "id": "standard",
+                "default": true,
+                "flatAdd": 0
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "improvementSurcharge",
+                "type": "flat",
+                "amount": 1,
+                "optional": false,
+                "label": "Improvement Surcharge"
+              },
+              {
+                "id": "mtaStateSurcharge",
+                "type": "flat",
+                "amount": 0.5,
+                "optional": true,
+                "label": "MTA State surcharge (eligible destination)"
+              },
+              {
+                "id": "rushHour",
+                "type": "flat",
+                "amount": 2.5,
+                "optional": true,
+                "label": "Weekday rush hour (4-8 PM, excluding holidays)"
+              },
+              {
+                "id": "nyCongestion96",
+                "label": "Manhattan south of 96th St (eligible trip)",
+                "type": "flat",
+                "amount": 2.5,
+                "optional": true
+              },
+              {
+                "id": "mtaCongestion60",
+                "label": "Congestion Relief Zone toll (eligible trip)",
+                "type": "flat",
+                "amount": 0.75,
+                "optional": true
+              }
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distance": 0.2,
+                "unit": "mile",
+                "amount": 0.7
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 60,
+              "amount": 0.7
+            },
+            "currency": "USD",
+            "currencyDecimals": 2
           }
         },
         "helpline": {
@@ -489,7 +672,8 @@
           "portal": "https://www.nyc.gov/site/tlc"
         }
       }
-    }
+    },
+    "currencyDecimals": 2
   },
   "germany": {
     "countryName": "Germany",
@@ -500,21 +684,19 @@
       "berlin": {
         "name": "Berlin",
         "effectiveFrom": "2022-07-01",
-        "notes": "Berlin Senate regulated Taxitarif: €4.30 base + €2.80/km (up to 7 km, then €2.10/km); €1.50 per large suitcase.",
+        "notes": "Berlin Senate regulated Taxitarif: €4.30 initial, €2.80/km (0-3 km), €2.60/km (3-7 km), €2.10/km (over 7 km); €39/hour (€0.65/min) waiting. Standard luggage is free; optional €1.50 BER airport pickup and €6.00 bulky luggage / large taxi surcharges apply conditionally.",
         "vehicles": {
           "taxi": {
             "label": "Regulated Berlin Taxi",
             "baseFare": 4.3,
             "baseDistance": 0,
             "perUnitRate": 2.8,
-            "nightMultiplier": 1.0,
+            "nightMultiplier": 1,
             "nightWindow": null,
             "waitingPerMin": 0.65,
             "slowTrafficPerMin": 0.65,
-            "luggagePerBag": 1.5,
-            "airportOrTollSurcharge": 1.5,
-            "nightFlatSurcharge": 0,
-            "minimumFare": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
             "distanceSlabs": [
               {
                 "upTo": 3,
@@ -528,6 +710,22 @@
                 "upTo": null,
                 "perUnitRate": 2.1
               }
+            ],
+            "surcharges": [
+              {
+                "id": "berAirportPickup",
+                "label": "BER Airport pickup (confirmed)",
+                "type": "flat",
+                "amount": 1.5,
+                "optional": true
+              },
+              {
+                "id": "berBulkyLuggage",
+                "label": "Bulky luggage / large taxi surcharge (verify conditions)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              }
             ]
           }
         },
@@ -540,6 +738,7 @@
           "portal": "https://www.berlin.de/labo"
         }
       }
-    }
+    },
+    "currencyDecimals": 2
   }
 }
