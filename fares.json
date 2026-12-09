@@ -243,7 +243,7 @@
       "dubai": {
         "name": "Dubai",
         "effectiveFrom": "2024-01-01",
-        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.50 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; per-km rate adjusts with fuel prices (~AED 2.19-2.45/km). Airport pickup has a separate starting fare (AED 20 standard / AED 25 van); Salik tolls (AED 4-6) apply separately.",
+        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.5 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; per-km rate adjusts with fuel prices (~AED 2.19-2.45/km). Airport pickup has a separate starting fare (AED 20 standard / AED 25 van); Salik tolls (AED 4-6) apply separately.",
         "vehicles": {
           "taxi": {
             "label": "RTA Standard Taxi",
@@ -736,6 +736,137 @@
           "tollFree": null,
           "emergency": "110",
           "portal": "https://www.berlin.de/labo"
+        }
+      }
+    },
+    "currencyDecimals": 2
+  },
+  "portugal": {
+    "countryName": "Portugal",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "distanceUnit": "km",
+    "cities": {
+      "lisbon": {
+        "name": "Lisbon",
+        "effectiveFrom": "2026-01-01",
+        "notes": "Lisbon municipal taxi tariff (day €3.25 / night €3.90 initial; €0.47/km day, €0.56/km night 21:00-06:00; €0.25/min waiting; €1.60 luggage). Subject to Portugal's Oct 2026 tariff framework/municipal rules; airport arrivals fixed-zone fares apply separately.",
+        "vehicles": {
+          "taxi": {
+            "label": "Standard Lisbon Taxi",
+            "baseFare": 3.25,
+            "baseDistance": 0,
+            "perUnitRate": 0.47,
+            "nightMultiplier": null,
+            "nightWindow": "21:00-06:00",
+            "waitingPerMin": 0.25,
+            "slowTrafficPerMin": 0.25,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "minimumFare": 3.25,
+            "nightFlatSurcharge": 0.65,
+            "surcharges": [
+              {
+                "id": "luggageSupplement",
+                "label": "Luggage supplement (flat)",
+                "type": "flat",
+                "amount": 1.6,
+                "optional": true
+              }
+            ],
+            "nightDistanceRate": 0.56
+          }
+        },
+        "helpline": {
+          "authority": "IMT / Lisbon Municipal Taxi Service",
+          "phone": "+351-210-488-488",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "112",
+          "portal": "https://www.imt-ip.pt"
+        }
+      }
+    },
+    "currencyDecimals": 2
+  },
+  "malaysia": {
+    "countryName": "Malaysia",
+    "currency": "MYR",
+    "currencySymbol": "RM",
+    "distanceUnit": "km",
+    "cities": {
+      "kualaLumpur": {
+        "name": "Kuala Lumpur",
+        "effectiveFrom": "2024-01-01",
+        "notes": "Regulated budget metered taxi reference: RM 3.00 first 1 km, RM 1.25/km thereafter, ~RM 0.42/min (RM 0.4167/min) waiting, and +50% late-night surcharge (00:00-06:00). E-hail/app rides (such as Grab) and airport/toll charges differ.",
+        "vehicles": {
+          "budgetTaxi": {
+            "label": "Budget Metered Taxi",
+            "baseFare": 3,
+            "baseDistance": 1,
+            "perUnitRate": 1.25,
+            "nightMultiplier": 1.5,
+            "nightWindow": "00:00-06:00",
+            "waitingPerMin": 0.42,
+            "slowTrafficPerMin": 0.42,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "APAD / Malaysia Transport & Police",
+          "phone": "1-800-88-7723",
+          "whatsapp": null,
+          "tollFree": "1-800-88-7723",
+          "emergency": "999",
+          "portal": "https://www.apad.gov.my"
+        }
+      }
+    },
+    "currencyDecimals": 2
+  },
+  "canada": {
+    "countryName": "Canada",
+    "currency": "CAD",
+    "currencySymbol": "C$",
+    "distanceUnit": "km",
+    "cities": {
+      "toronto": {
+        "name": "Toronto",
+        "effectiveFrom": "2026-07-01",
+        "notes": "City of Toronto municipal taxicab meter tariff: C$4.25 initial flag-fall (includes first 0.143 km), C$0.25 per 0.143 km thereafter (~C$1.75/km), and C$0.25 per 29 seconds stopped/waiting (~C$0.52/min). Pearson Airport (YYZ) pickups follow zone rates.",
+        "vehicles": {
+          "taxi": {
+            "label": "Toronto Municipal Taxicab",
+            "baseFare": 4.25,
+            "baseDistance": 0.143,
+            "perUnitRate": 1.75,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": 0.52,
+            "slowTrafficPerMin": 0.52,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distanceKm": 0.143,
+                "amount": 0.25
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 29,
+              "amount": 0.25
+            }
+          }
+        },
+        "helpline": {
+          "authority": "City of Toronto Licensing & Standards",
+          "phone": "311",
+          "whatsapp": null,
+          "tollFree": "416-392-2489",
+          "emergency": "911",
+          "portal": "https://www.toronto.ca"
         }
       }
     },
