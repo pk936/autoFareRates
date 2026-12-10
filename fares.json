@@ -838,5 +838,139 @@
         "visible": false
       }
     }
+  },
+  "malaysia": {
+    "countryName": "Malaysia",
+    "currency": "MYR",
+    "currencySymbol": "RM",
+    "distanceUnit": "km",
+    "currencyDecimals": 2,
+    "cities": {
+      "kualaLumpur": {
+        "name": "Kuala Lumpur",
+        "effectiveFrom": "Unknown",
+        "visible": false,
+        "notes": "Indicative budget metered taxi estimate: RM3 first km, RM1.25/km thereafter, approximately RM0.42/min waiting, 50% midnight surcharge. Current APAD approval and operator eligibility require verification; airport/app rides differ.",
+        "vehicles": {
+          "budgetTaxi": {
+            "label": "Budget Metered Taxi",
+            "baseFare": 3,
+            "baseDistance": 1,
+            "perUnitRate": 1.25,
+            "nightMultiplier": 1.5,
+            "nightWindow": "00:00-06:00",
+            "waitingPerMin": 0.4167,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Agensi Pengangkutan Awam Darat (APAD)",
+          "phone": "+60 3-2602 5060",
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "999",
+          "portal": "https://www.apad.gov.my/"
+        }
+      }
+    }
+  },
+  "portugal": {
+    "countryName": "Portugal",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "distanceUnit": "km",
+    "currencyDecimals": 2,
+    "cities": {
+      "lisbon": {
+        "name": "Lisbon",
+        "effectiveFrom": "Unknown",
+        "visible": false,
+        "notes": "Indicative legacy Lisbon metered tariff: €3.25 daytime base, €0.47/km, €0.65 night base supplement and €0.56/km night, €0.25/min waiting. October 2026 distance-plus-total-time framework and municipal rates require verified integration before enabling. Airport fixed-zone fares are NOT included.",
+        "vehicles": {
+          "taxi": {
+            "label": "Lisbon Taxi",
+            "baseFare": 3.25,
+            "baseDistance": 0,
+            "perUnitRate": 0.47,
+            "nightMultiplier": 1,
+            "nightWindow": "21:00-06:00",
+            "nightFlatSurcharge": 0.65,
+            "nightDistanceRate": 0.56,
+            "waitingPerMin": 0.25,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "surcharges": [
+              {
+                "id": "luggageSupplement",
+                "label": "Luggage supplement (if applicable)",
+                "type": "flat",
+                "amount": 1.6,
+                "optional": true
+              }
+            ]
+          }
+        },
+        "helpline": {
+          "authority": "Instituto da Mobilidade e dos Transportes (IMT)",
+          "phone": null,
+          "whatsapp": null,
+          "tollFree": null,
+          "emergency": "112",
+          "portal": "https://www.imt-ip.pt/"
+        }
+      }
+    }
+  },
+  "canada": {
+    "countryName": "Canada",
+    "currency": "CAD",
+    "currencySymbol": "C$",
+    "distanceUnit": "km",
+    "currencyDecimals": 2,
+    "cities": {
+      "toronto": {
+        "name": "Toronto",
+        "effectiveFrom": "Unknown",
+        "visible": false,
+        "notes": "Indicative municipal metered taxi: C$4.25 includes first 143m; C$0.25 each additional started 143m, C$0.25 each started 29 seconds of eligible waiting. Pearson Airport fixed-zone fares excluded.",
+        "vehicles": {
+          "taxi": {
+            "label": "Municipal Taxicab",
+            "baseFare": 4.25,
+            "baseDistance": 0.143,
+            "perUnitRate": 1.7482517482517483,
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distance": 0.143,
+                "unit": "km",
+                "amount": 0.25
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 29,
+              "amount": 0.25
+            },
+            "waitingPerMin": 0.5172413793103449,
+            "slowTrafficPerMin": null,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "City of Toronto Municipal Licensing & Standards",
+          "phone": "311",
+          "whatsapp": null,
+          "tollFree": "416-392-2489",
+          "emergency": "911",
+          "portal": "https://www.toronto.ca/"
+        }
+      }
+    }
   }
 }
