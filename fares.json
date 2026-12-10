@@ -340,57 +340,25 @@
             "tariffs": [
               {
                 "id": "lateNight",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "timeWindow": "00:00-05:59",
                 "multiplier": 1.5
               },
               {
                 "id": "peak_morning",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "multiplier": 1.25,
                 "timeWindow": "06:00-09:29"
               },
               {
                 "id": "peak_evening",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "multiplier": 1.25,
                 "timeWindow": "17:00-23:59"
               },
               {
                 "id": "standard",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "default": true,
                 "multiplier": 1
               }
@@ -596,48 +564,25 @@
             "tariffs": [
               {
                 "id": "tariff3",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "timeWindow": "22:00-04:59",
                 "multiplier": 1.25
               },
               {
                 "id": "tariff2",
-                "days": [
-                  "sat",
-                  "sun"
-                ],
+                "days": ["sat", "sun"],
                 "timeWindow": "05:00-21:59",
                 "multiplier": 1.15
               },
               {
                 "id": "tariff2_weekday",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri"],
                 "timeWindow": "20:00-21:59",
                 "multiplier": 1.15
               },
               {
                 "id": "tariff1",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri"],
                 "timeWindow": "05:00-19:59",
                 "multiplier": 1
               }
@@ -705,15 +650,7 @@
             "tariffs": [
               {
                 "id": "overnight",
-                "days": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ],
+                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "timeWindow": "20:00-05:59",
                 "flatAdd": 1
               },
@@ -886,7 +823,8 @@
             "slowTrafficPerMin": null,
             "luggagePerBag": null,
             "airportOrTollSurcharge": null,
-            "nightDistanceIncrementAmount": 17
+            "nightDistanceIncrementAmount": 17,
+            "waitingMaxMinutes": 30
           }
         },
         "helpline": {
