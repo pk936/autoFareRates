@@ -48,7 +48,8 @@
           "tollFree": "1800-22-0110",
           "emergency": "112",
           "portal": "https://trafficpolicemumbai.maharashtra.gov.in"
-        }
+        },
+        "visible": true
       },
       "delhi": {
         "name": "Delhi",
@@ -102,7 +103,8 @@
           "tollFree": "011-42400400",
           "emergency": "112",
           "portal": "https://traffic.delhipolice.gov.in"
-        }
+        },
+        "visible": true
       },
       "bengaluru": {
         "name": "Bengaluru",
@@ -130,7 +132,8 @@
           "tollFree": "1800-425-1616",
           "emergency": "112",
           "portal": "https://btp.gov.in"
-        }
+        },
+        "visible": true
       },
       "chennai": {
         "name": "Chennai",
@@ -157,7 +160,8 @@
           "tollFree": "1800-425-5430",
           "emergency": "112",
           "portal": "https://tnsta.gov.in"
-        }
+        },
+        "visible": true
       },
       "ahmedabad": {
         "name": "Ahmedabad",
@@ -192,7 +196,8 @@
           "tollFree": "1800-233-1122",
           "emergency": "112",
           "portal": "https://cot.gujarat.gov.in/"
-        }
+        },
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -228,7 +233,8 @@
           "tollFree": null,
           "emergency": "119",
           "portal": "https://www.rpta.wp.gov.lk"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -264,7 +270,8 @@
           "tollFree": "16107",
           "emergency": "999",
           "portal": "https://brta.gov.bd"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -302,7 +309,8 @@
           "tollFree": "8009090",
           "emergency": "999",
           "portal": "https://www.rta.ae"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 2
@@ -332,25 +340,57 @@
             "tariffs": [
               {
                 "id": "lateNight",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "timeWindow": "00:00-05:59",
                 "multiplier": 1.5
               },
               {
                 "id": "peak_morning",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "multiplier": 1.25,
                 "timeWindow": "06:00-09:29"
               },
               {
                 "id": "peak_evening",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "multiplier": 1.25,
                 "timeWindow": "17:00-23:59"
               },
               {
                 "id": "standard",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "default": true,
                 "multiplier": 1
               }
@@ -410,7 +450,8 @@
           "tollFree": "1800-225-5582",
           "emergency": "999",
           "portal": "https://www.lta.gov.sg"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 2
@@ -472,7 +513,8 @@
           "tollFree": "1584",
           "emergency": "191",
           "portal": "https://www.dlt.go.th"
-        }
+        },
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -522,7 +564,8 @@
           "tollFree": null,
           "emergency": "110",
           "portal": "https://www.tokyo-tc.or.jp"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -553,25 +596,48 @@
             "tariffs": [
               {
                 "id": "tariff3",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "timeWindow": "22:00-04:59",
                 "multiplier": 1.25
               },
               {
                 "id": "tariff2",
-                "days": ["sat", "sun"],
+                "days": [
+                  "sat",
+                  "sun"
+                ],
                 "timeWindow": "05:00-21:59",
                 "multiplier": 1.15
               },
               {
                 "id": "tariff2_weekday",
-                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri"
+                ],
                 "timeWindow": "20:00-21:59",
                 "multiplier": 1.15
               },
               {
                 "id": "tariff1",
-                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri"
+                ],
                 "timeWindow": "05:00-19:59",
                 "multiplier": 1
               }
@@ -608,7 +674,8 @@
           "tollFree": null,
           "emergency": "999",
           "portal": "https://tfl.gov.uk/modes/taxis-and-minicabs"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 2
@@ -638,7 +705,15 @@
             "tariffs": [
               {
                 "id": "overnight",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+                "days": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ],
                 "timeWindow": "20:00-05:59",
                 "flatAdd": 1
               },
@@ -708,7 +783,8 @@
           "tollFree": "212-639-9675",
           "emergency": "911",
           "portal": "https://www.nyc.gov/site/tlc"
-        }
+        },
+        "visible": false
       }
     },
     "currencyDecimals": 2
@@ -774,7 +850,8 @@
           "tollFree": null,
           "emergency": "110",
           "portal": "https://www.berlin.de/labo"
-        }
+        },
+        "visible": true
       }
     },
     "currencyDecimals": 2
@@ -819,7 +896,8 @@
           "tollFree": null,
           "emergency": "100",
           "portal": "https://www.dotm.gov.np/"
-        }
+        },
+        "visible": false
       }
     }
   }
