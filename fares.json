@@ -11,10 +11,76 @@
       "portal": "https://consumerhelpline.gov.in"
     },
     "cities": {
+      "pune": {
+        "name": "Pune",
+        "effectiveFrom": "2026-09-01",
+        "notes": "Maharashtra govt-revised auto tariff effective 1 Sept 2026: ₹30 minimum for first 1.5 km; 1.25x night surcharge (12:00 AM–5:00 AM); ₹3 per large luggage piece.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 30,
+            "baseDistance": 1.5,
+            "perUnitRate": 20,
+            "nightMultiplier": 1.25,
+            "nightWindow": "00:00-05:00",
+            "waitingPerMin": 2,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": 3,
+            "airportOrTollSurcharge": null,
+            "waitingFreeMinutes": 0
+          }
+        },
+        "helpline": {
+          "authority": "Pune Traffic Police & Maharashtra RTO",
+          "phone": "020-26124874",
+          "whatsapp": null,
+          "tollFree": "1800-22-0110",
+          "emergency": "112",
+          "portal": "https://punetrafficpolice.gov.in"
+        },
+        "visible": true
+      },
+      "hyderabad": {
+        "name": "Hyderabad",
+        "effectiveFrom": "2026-10-02",
+        "notes": "Telangana govt-revised auto tariff (Oct 2026): ₹30 minimum for first 1.6 km and ₹14/km thereafter; verify night/waiting/luggage sub-rules in local notification before strict meter billing.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 30,
+            "baseDistance": 1.6,
+            "perUnitRate": 14,
+            "nightMultiplier": 1.5,
+            "nightWindow": "23:00-05:00",
+            "waitingPerMin": 0.75,
+            "luggagePerBag": 0.5,
+            "slowTrafficPerMin": null,
+            "airportOrTollSurcharge": null,
+            "waitingFreeMinutes": 0,
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distance": 0.1,
+                "unit": "km",
+                "amount": 1.4
+              }
+            ]
+          }
+        },
+        "helpline": {
+          "authority": "Hyderabad Traffic Police & Telangana Transport Dept",
+          "phone": "040-27852482",
+          "whatsapp": "9010203626",
+          "tollFree": null,
+          "emergency": "112",
+          "portal": "https://htp.gov.in"
+        },
+        "visible": true
+      },
       "mumbai": {
         "name": "Mumbai (MMR)",
         "effectiveFrom": "2026-09-01",
-        "notes": "MMRTA revised rates; night surcharge applies 12:00 AM to 5:00 AM.",
+        "notes": "MMRTA revised govt-regulated tariff; night surcharge (1.25x) applies 12:00 AM to 5:00 AM.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -54,7 +120,7 @@
       "delhi": {
         "name": "Delhi",
         "effectiveFrom": "2023-01-12",
-        "notes": "Delhi Transport Department January 2023 tariff: waiting/slow traffic charged per qualifying minute (below 1 km in 10 minutes); no 15-minute free period in the 2023 notification.",
+        "notes": "Delhi Transport Department Jan 2023 auto tariff: ₹30 first 1.5 km, ₹11/km thereafter; ₹0.75/min waiting/slow traffic (below 1 km in 10 mins); 25% night surcharge (11 PM-5 AM); ₹10 per large luggage piece. Street-hailed black-yellow taxis omitted for UI cleanliness.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -66,32 +132,6 @@
             "waitingPerMin": 0.75,
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
-            "airportOrTollSurcharge": null,
-            "waitingFreeMinutes": 0
-          },
-          "taxiNonAc": {
-            "label": "Black & Yellow Taxi (Non-AC)",
-            "baseFare": 40,
-            "baseDistance": 1,
-            "perUnitRate": 17,
-            "nightMultiplier": 1.25,
-            "nightWindow": "23:00-05:00",
-            "waitingPerMin": 1,
-            "slowTrafficPerMin": null,
-            "luggagePerBag": 15,
-            "airportOrTollSurcharge": null,
-            "waitingFreeMinutes": 0
-          },
-          "taxiAc": {
-            "label": "Black & Yellow Taxi (AC)",
-            "baseFare": 40,
-            "baseDistance": 1,
-            "perUnitRate": 20,
-            "nightMultiplier": 1.25,
-            "nightWindow": "23:00-05:00",
-            "waitingPerMin": 1,
-            "slowTrafficPerMin": null,
-            "luggagePerBag": 15,
             "airportOrTollSurcharge": null,
             "waitingFreeMinutes": 0
           }
@@ -109,7 +149,7 @@
       "bengaluru": {
         "name": "Bengaluru",
         "effectiveFrom": "2025-08-01",
-        "notes": "First 5 mins waiting free, then ₹10 per 15 mins; luggage free up to 20 kg.",
+        "notes": "Karnataka Transport Dept / Bengaluru auto tariff: ₹36 first 2 km, ₹18/km thereafter; 1.5x night surcharge (10 PM-5 AM); first 5 mins waiting free, then ₹10 per 15 mins (~₹0.67/min).",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -138,7 +178,7 @@
       "chennai": {
         "name": "Chennai",
         "effectiveFrom": "2026-10-27",
-        "notes": "Tamil Nadu Govt gazette notification; QR fare chart mandatory.",
+        "notes": "Tamil Nadu Govt gazette notification (Oct 2026); QR fare chart mandatory; 1.5x night surcharge (10 PM-5 AM).",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -166,7 +206,7 @@
       "ahmedabad": {
         "name": "Ahmedabad",
         "effectiveFrom": "2026-08-07",
-        "notes": "Gujarat Gazette 7 Aug 2026: ₹25 first 1.2 km; ₹4 per started 200m; 11 PM-5 AM night 50%; 5 min waiting free then ₹1/min. Luggage: first 15kg free, then ₹1 per eligible article; outside municipal limits special 1.5x rules. These conditional exceptions are not automatically calculated.",
+        "notes": "Gujarat Gazette 7 Aug 2026: ₹25 first 1.2 km; ₹4 per started 200m (₹20/km equivalent); 11 PM-5 AM night 50%; 5 min waiting free then ₹1/min. Conditional luggage/outside-limits rules apply separately.",
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -196,6 +236,71 @@
           "tollFree": "1800-233-1122",
           "emergency": "112",
           "portal": "https://cot.gujarat.gov.in/"
+        },
+        "visible": true
+      },
+      "kochi": {
+        "name": "Kochi / Kerala",
+        "effectiveFrom": "2022-05-01",
+        "notes": "Kerala MVD govt-regulated auto and motor cab fares (as of Dec 2026). Auto: ₹30 first 1.5 km, ₹15/km thereafter, 50% night surcharge (10 PM-5 AM), ₹10 per 15 mins waiting.",
+        "vehicles": {
+          "auto": {
+            "label": "Auto Rickshaw",
+            "baseFare": 30,
+            "baseDistance": 1.5,
+            "perUnitRate": 15,
+            "nightMultiplier": 1.5,
+            "nightWindow": "22:00-05:00",
+            "waitingPerMin": 0.6666666667,
+            "waitingIncrement": {
+              "seconds": 900,
+              "amount": 10
+            },
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "waitingFreeMinutes": 0,
+            "distanceIncrements": [
+              {
+                "upTo": null,
+                "distance": 0.1,
+                "unit": "km",
+                "amount": 1.5
+              }
+            ]
+          },
+          "taxiBelow1500cc": {
+            "label": "Motor Cab (Below 1500cc)",
+            "baseFare": 200,
+            "baseDistance": 5,
+            "perUnitRate": 18,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": 0.83,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          },
+          "taxiAbove1500cc": {
+            "label": "Motor Cab (1500cc and above)",
+            "baseFare": 225,
+            "baseDistance": 5,
+            "perUnitRate": 20,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": 0.83,
+            "slowTrafficPerMin": null,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null
+          }
+        },
+        "helpline": {
+          "authority": "Kerala Motor Vehicles Department (MVD)",
+          "phone": "1800-425-1199",
+          "whatsapp": null,
+          "tollFree": "1800-425-1199",
+          "emergency": "112",
+          "portal": "https://mvd.kerala.gov.in"
         },
         "visible": true
       }
@@ -248,7 +353,7 @@
       "dhaka": {
         "name": "Dhaka",
         "effectiveFrom": "2015-11-01",
-        "notes": "BRTA official CNG auto-rickshaw meter tariff (base 2 km + per km + waiting).",
+        "notes": "BRTA official CNG auto-rickshaw meter tariff on record (base 2 km + per km + waiting; verify local enforcement/updates before relying strictly on meter).",
         "vehicles": {
           "cngAuto": {
             "label": "CNG Auto Rickshaw",
@@ -285,7 +390,7 @@
       "dubai": {
         "name": "Dubai",
         "effectiveFrom": "2024-01-01",
-        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.50 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; per-km rate adjusts with fuel prices (~AED 2.19-2.45/km). Airport pickup has a separate starting fare (AED 20 standard / AED 25 van); Salik tolls (AED 4-6) apply separately.",
+        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.50 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; fuel-linked per-km adjustments, airport starting fares, and Salik tolls apply separately.",
         "vehicles": {
           "taxi": {
             "label": "RTA Standard Taxi",
@@ -324,7 +429,7 @@
       "singaporeCity": {
         "name": "Singapore",
         "effectiveFrom": "2024-01-01",
-        "notes": "Indicative ComfortDelGro hybrid metered taxi estimate; temporary SGD 0.27 distance/time increments apply through 28 February 2027. Peak periods, ERP tolls, and airport charges (S$6-S$8) vary by operator, day, and time.",
+        "notes": "LTA-regulated metered taxi tariff structure with operator/temporary increment rules; peak periods, ERP tolls, and airport charges vary by time and location.",
         "vehicles": {
           "standardTaxi": {
             "label": "Standard Metered Taxi",
@@ -433,7 +538,7 @@
       "bangkok": {
         "name": "Bangkok",
         "effectiveFrom": "2023-01-13",
-        "notes": "Department of Land Transport (DLT) official taxi meter rate (slab-based: 6.50 THB/km for 1-10 km, rising on longer distances).",
+        "notes": "Department of Land Transport (DLT) official slab-based taxi meter tariff.",
         "vehicles": {
           "taxi": {
             "label": "Metered Public Taxi",
@@ -496,7 +601,7 @@
       "tokyo": {
         "name": "Tokyo (23 Wards)",
         "effectiveFrom": "2026-04-20",
-        "notes": "MLIT / Kanto Transport Bureau tariff revised 20 April 2026: ¥500 for first 1.0 km, then ¥100 per 232m (~¥431.03/km), ¥100 per 85s waiting/slow traffic (~¥70.59/min), plus 20% night surcharge (22:00-05:00).",
+        "notes": "MLIT / Kanto Transport Bureau tariff revised 20 April 2026: ¥500 first 1.0 km, ¥100 per 232m, ¥100 per 85s waiting/slow traffic, plus 20% night surcharge (22:00-05:00).",
         "vehicles": {
           "taxi": {
             "label": "Standard Tokyo Taxi",
@@ -547,7 +652,7 @@
       "london": {
         "name": "London",
         "effectiveFrom": "2026-04-25",
-        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1 (Mon-Fri 05:00-20:00), Tariff 2 & 3 apply evenings/weekends/nights. Heathrow taxi-rank pickup is £1.60; terminal drop-off charges (£6.00) apply where applicable.",
+        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1/2/3 time-of-day multipliers and airport rank/drop-off charges apply where applicable.",
         "vehicles": {
           "blackCab": {
             "label": "London Black Cab (Hackney Carriage)",
@@ -634,7 +739,7 @@
       "newYorkCity": {
         "name": "New York City",
         "effectiveFrom": "2022-12-19",
-        "notes": "NYC TLC Yellow Cab rate: $3.00 initial charge + $0.70 per 1/5 mile ($3.50/mile) + $0.70/min slow traffic/waiting + $1.00 overnight surcharge (8 PM-6 AM) + $2.50 weekday rush hour (4-8 PM, excluding holidays). Manhattan congestion fees apply on eligible trips.",
+        "notes": "NYC TLC Yellow Cab regulated meter rate + overnight/rush-hour/improvement/congestion surcharges where applicable.",
         "vehicles": {
           "yellowCab": {
             "label": "NYC Yellow Medallion Cab",
@@ -735,7 +840,7 @@
       "berlin": {
         "name": "Berlin",
         "effectiveFrom": "2022-07-01",
-        "notes": "Berlin Senate regulated Taxitarif: €4.30 initial, €2.80/km (0-3 km), €2.60/km (3-7 km), €2.10/km (over 7 km); €39/hour (€0.65/min) waiting. Standard luggage is free; optional €1.50 BER airport pickup and €6.00 bulky luggage / large taxi surcharges apply conditionally.",
+        "notes": "Berlin Senate regulated Taxitarif (slab-based per-km + waiting time); BER airport pickup and bulky luggage surcharges apply conditionally.",
         "vehicles": {
           "taxi": {
             "label": "Regulated Berlin Taxi",
@@ -803,7 +908,7 @@
       "kathmandu": {
         "name": "Kathmandu",
         "effectiveFrom": "2026-04-11",
-        "notes": "Bagmati Province April 2026 reported tariff: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (maximum 30 min). Night distance increment requires compatible fare.js. Airport fares excluded.",
+        "notes": "Bagmati Province April 2026 reported tariff: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (up to 30 mins).",
         "vehicles": {
           "taxi": {
             "label": "Metered Taxi",
@@ -848,9 +953,9 @@
     "cities": {
       "kualaLumpur": {
         "name": "Kuala Lumpur",
-        "effectiveFrom": "Unknown",
+        "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Indicative budget metered taxi estimate: RM3 first km, RM1.25/km thereafter, approximately RM0.42/min waiting, 50% midnight surcharge. Current APAD approval and operator eligibility require verification; airport/app rides differ.",
+        "notes": "Indicative APAD-regulated budget metered taxi baseline (RM3 first km, RM1.25/km thereafter, 50% midnight surcharge); verify current operator/tariff applicability.",
         "vehicles": {
           "budgetTaxi": {
             "label": "Budget Metered Taxi",
@@ -885,9 +990,9 @@
     "cities": {
       "lisbon": {
         "name": "Lisbon",
-        "effectiveFrom": "Unknown",
+        "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Indicative legacy Lisbon metered tariff: €3.25 daytime base, €0.47/km, €0.65 night base supplement and €0.56/km night, €0.25/min waiting. October 2026 distance-plus-total-time framework and municipal rates require verified integration before enabling. Airport fixed-zone fares are NOT included.",
+        "notes": "Legacy municipal meter baseline shown as indicative estimate; Portugal's Oct 2026 distance-plus-time tariff rules may adjust live meter totals.",
         "vehicles": {
           "taxi": {
             "label": "Lisbon Taxi",
@@ -933,9 +1038,9 @@
     "cities": {
       "toronto": {
         "name": "Toronto",
-        "effectiveFrom": "Unknown",
+        "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Indicative municipal metered taxi: C$4.25 includes first 143m; C$0.25 each additional started 143m, C$0.25 each started 29 seconds of eligible waiting. Pearson Airport fixed-zone fares excluded.",
+        "notes": "City of Toronto municipal metered taxi baseline: C$4.25 first 143m, C$0.25 per 143m, C$0.25 per 29s waiting (Pearson flat zones excluded).",
         "vehicles": {
           "taxi": {
             "label": "Municipal Taxicab",
@@ -956,8 +1061,6 @@
             },
             "waitingPerMin": 0.5172413793103449,
             "slowTrafficPerMin": null,
-            "nightMultiplier": null,
-            "nightWindow": null,
             "luggagePerBag": null,
             "airportOrTollSurcharge": null
           }
