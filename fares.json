@@ -429,7 +429,7 @@
       "singaporeCity": {
         "name": "Singapore",
         "effectiveFrom": "2024-01-01",
-        "notes": "LTA-regulated metered taxi tariff structure with operator/temporary increment rules; peak periods, ERP tolls, and airport charges vary by time and location.",
+        "notes": "LTA-regulated metered taxi tariff structure with operator/temporary increment rules; peak periods, ERP tolls, and airport charges vary by time and location. Hidden pending selection of a named taxi operator and correct peak/day rules.",
         "vehicles": {
           "standardTaxi": {
             "label": "Standard Metered Taxi",
@@ -538,10 +538,10 @@
       "bangkok": {
         "name": "Bangkok",
         "effectiveFrom": "2023-01-13",
-        "notes": "Department of Land Transport (DLT) official slab-based taxi meter tariff.",
+        "notes": "Department of Land Transport (DLT) official slab-based taxi meter tariff. Starting fare is vehicle-class specific; 40 THB class is not modeled.",
         "vehicles": {
           "taxi": {
-            "label": "Metered Public Taxi",
+            "label": "Standard Sedan Metered Taxi (35 THB flag-fall)",
             "baseFare": 35,
             "baseDistance": 1,
             "perUnitRate": 6.5,
@@ -638,7 +638,7 @@
           "emergency": "110",
           "portal": "https://www.tokyo-tc.or.jp"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -652,7 +652,7 @@
       "london": {
         "name": "London",
         "effectiveFrom": "2026-04-25",
-        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1/2/3 time-of-day multipliers and airport rank/drop-off charges apply where applicable.",
+        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1/2/3 time-of-day multipliers and airport rank/drop-off charges apply where applicable. Hidden until simultaneous distance/time metering and tariff switching are implemented.",
         "vehicles": {
           "blackCab": {
             "label": "London Black Cab (Hackney Carriage)",
@@ -739,12 +739,12 @@
       "newYorkCity": {
         "name": "New York City",
         "effectiveFrom": "2022-12-19",
-        "notes": "NYC TLC Yellow Cab regulated meter rate + overnight/rush-hour/improvement/congestion surcharges where applicable.",
+        "notes": "NYC TLC Yellow Cab regulated meter rate + overnight/rush-hour/improvement/congestion surcharges where applicable. Initial $3 flag fall does not include a free 0.2 mile.",
         "vehicles": {
           "yellowCab": {
             "label": "NYC Yellow Medallion Cab",
             "baseFare": 3,
-            "baseDistance": 0.2,
+            "baseDistance": 0,
             "perUnitRate": 3.5,
             "nightMultiplier": 1,
             "nightWindow": "20:00-06:00",
@@ -826,7 +826,7 @@
           "emergency": "911",
           "portal": "https://www.nyc.gov/site/tlc"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 2
@@ -908,7 +908,7 @@
       "kathmandu": {
         "name": "Kathmandu",
         "effectiveFrom": "2026-04-11",
-        "notes": "Bagmati Province April 2026 reported tariff: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (up to 30 mins).",
+        "notes": "Bagmati Province April 2026 reported tariff: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (up to 30 mins). Hidden until official meter tariff and night increments are validated.",
         "vehicles": {
           "taxi": {
             "label": "Metered Taxi",
@@ -992,7 +992,7 @@
         "name": "Lisbon",
         "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Legacy municipal meter baseline shown as indicative estimate; Portugal's Oct 2026 distance-plus-time tariff rules may adjust live meter totals.",
+        "notes": "Legacy municipal meter baseline shown as indicative estimate; Portugal's Oct 2026 distance-plus-time tariff rules may adjust live meter totals. Hidden: 2026 duration-based tariff fields are not configured.",
         "vehicles": {
           "taxi": {
             "label": "Lisbon Taxi",
@@ -1039,7 +1039,7 @@
       "toronto": {
         "name": "Toronto",
         "effectiveFrom": "2026-12-01",
-        "visible": false,
+        "visible": true,
         "notes": "City of Toronto municipal metered taxi baseline: C$4.25 first 143m, C$0.25 per 143m, C$0.25 per 29s waiting (Pearson flat zones excluded).",
         "vehicles": {
           "taxi": {
