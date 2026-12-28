@@ -15,6 +15,12 @@
         "name": "Pune",
         "effectiveFrom": "2026-09-01",
         "notes": "Maharashtra govt-revised auto tariff effective 1 Sept 2026: ₹30 minimum for first 1.5 km; 1.25x night surcharge (12:00 AM–5:00 AM); ₹3 per large luggage piece.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Core auto tariff verified for Dec 2026 review."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -43,28 +49,25 @@
       "hyderabad": {
         "name": "Hyderabad",
         "effectiveFrom": "2026-10-02",
-        "notes": "Telangana govt-revised auto tariff (Oct 2026): ₹30 minimum for first 1.6 km and ₹14/km thereafter; verify night/waiting/luggage sub-rules in local notification before strict meter billing.",
+        "notes": "Telangana govt-revised auto tariff (Oct 2026): ₹30 minimum for first 1.6 km and ₹14/km thereafter. Current official night, waiting/slow-traffic, and luggage rules are not verified; hidden until those fare components are confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28",
+          "note": "Core rates noted; kept hidden pending full night, waiting, and luggage verification."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
             "baseFare": 30,
             "baseDistance": 1.6,
             "perUnitRate": 14,
-            "nightMultiplier": 1.5,
-            "nightWindow": "23:00-05:00",
-            "waitingPerMin": 0.75,
-            "luggagePerBag": 0.5,
+            "nightMultiplier": null,
+            "nightWindow": null,
+            "waitingPerMin": null,
+            "luggagePerBag": null,
             "slowTrafficPerMin": null,
-            "airportOrTollSurcharge": null,
-            "waitingFreeMinutes": 0,
-            "distanceIncrements": [
-              {
-                "upTo": null,
-                "distance": 0.1,
-                "unit": "km",
-                "amount": 1.4
-              }
-            ]
+            "airportOrTollSurcharge": null
           }
         },
         "helpline": {
@@ -75,12 +78,18 @@
           "emergency": "112",
           "portal": "https://htp.gov.in"
         },
-        "visible": true
+        "visible": false
       },
       "mumbai": {
         "name": "Mumbai (MMR)",
         "effectiveFrom": "2026-09-01",
         "notes": "MMRTA revised govt-regulated tariff; night surcharge (1.25x) applies 12:00 AM to 5:00 AM.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Verified against Sept 2026 MMRTA revision."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -121,6 +130,12 @@
         "name": "Delhi",
         "effectiveFrom": "2023-01-12",
         "notes": "Delhi Transport Department Jan 2023 auto tariff: ₹30 first 1.5 km, ₹11/km thereafter; ₹0.75/min waiting/slow traffic (below 1 km in 10 mins); 25% night surcharge (11 PM-5 AM); ₹10 per large luggage piece. Street-hailed black-yellow taxis omitted for UI cleanliness.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Confirmed still in force through Dec 2026 with no notified hike."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -150,6 +165,12 @@
         "name": "Bengaluru",
         "effectiveFrom": "2025-08-01",
         "notes": "Karnataka Transport Dept / Bengaluru auto tariff: ₹36 first 2 km, ₹18/km thereafter; 1.5x night surcharge (10 PM-5 AM); first 5 mins waiting free, then ₹10 per 15 mins (~₹0.67/min).",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Verified against Aug 2025 RTA tariff."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -158,11 +179,15 @@
             "perUnitRate": 18,
             "nightMultiplier": 1.5,
             "nightWindow": "22:00-05:00",
-            "waitingPerMin": 0.67,
+            "waitingPerMin": 0.6666666667,
             "slowTrafficPerMin": null,
             "luggagePerBag": 10,
             "airportOrTollSurcharge": null,
-            "waitingFreeMinutes": 5
+            "waitingFreeMinutes": 5,
+            "waitingIncrement": {
+              "seconds": 900,
+              "amount": 10
+            }
           }
         },
         "helpline": {
@@ -179,6 +204,12 @@
         "name": "Chennai",
         "effectiveFrom": "2026-10-27",
         "notes": "Tamil Nadu Govt gazette notification (Oct 2026); QR fare chart mandatory; 1.5x night surcharge (10 PM-5 AM).",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Verified against Oct 2026 TN tariff revision."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -207,6 +238,12 @@
         "name": "Ahmedabad",
         "effectiveFrom": "2026-08-07",
         "notes": "Gujarat Gazette 7 Aug 2026: ₹25 first 1.2 km; ₹4 per started 200m (₹20/km equivalent); 11 PM-5 AM night 50%; 5 min waiting free then ₹1/min. Conditional luggage/outside-limits rules apply separately.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Verified against Aug 2026 Gujarat Gazette schedule."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -242,7 +279,13 @@
       "kochi": {
         "name": "Kochi / Kerala",
         "effectiveFrom": "2022-05-01",
-        "notes": "Kerala MVD govt-regulated auto and motor cab fares (as of Dec 2026). Auto: ₹30 first 1.5 km, ₹15/km thereafter, 50% night surcharge (10 PM-5 AM), ₹10 per 15 mins waiting.",
+        "notes": "Recorded Kerala MVD auto and motor cab fares. Auto: ₹30 first 1.5 km, ₹15/km thereafter, 50% night surcharge (10 PM-5 AM), ₹10 per 15 mins waiting. Note: A Kerala fare panel recommended a hike (e.g., auto ₹40 / 1.5 km, ₹20/km) on 28 Dec 2026; pending cabinet approval.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Current rates verified as of Dec 2026; re-check after Jan 1, 2027 for cabinet approval."
+        },
         "vehicles": {
           "auto": {
             "label": "Auto Rickshaw",
@@ -316,7 +359,12 @@
       "westernProvince": {
         "name": "Colombo / Western Province",
         "effectiveFrom": "2026-03-23",
-        "notes": "Regulated by Western Province Road Passenger Transport Authority (RPTAWP).",
+        "notes": "Western Province RPTAWP regulates this service, but the current effective flag-down amount, distance increments, waiting rules, and applicability could not be verified from a current official tariff notice. Hidden until those fare components are confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "tuktuk": {
             "label": "Tuk-Tuk (Three-Wheeler)",
@@ -353,7 +401,12 @@
       "dhaka": {
         "name": "Dhaka",
         "effectiveFrom": "2015-11-01",
-        "notes": "BRTA official CNG auto-rickshaw meter tariff on record (base 2 km + per km + waiting; verify local enforcement/updates before relying strictly on meter).",
+        "notes": "The BRTA tariff material located is dated 2015/2021 and does not establish the currently applicable meter schedule. Current base, distance increments, waiting rules, and enforcement status remain unverified; hidden until a current official tariff is confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "cngAuto": {
             "label": "CNG Auto Rickshaw",
@@ -390,7 +443,12 @@
       "dubai": {
         "name": "Dubai",
         "effectiveFrom": "2024-01-01",
-        "notes": "RTA road-hail standard taxi estimate: AED 5 daytime / AED 5.50 night (10 PM-6 AM) flag-fall, AED 12 minimum fare; fuel-linked per-km adjustments, airport starting fares, and Salik tolls apply separately.",
+        "notes": "Reported regular road-hail amounts: AED 5 day / AED 5.50 night (22:00-06:00), AED 2.23/km, AED 0.50/min waiting, minimum AED 12. Current RTA effective schedule and eligibility are not verified; airport, e-hail, Salik, event pricing, and mid-trip time changes are not modeled. Hidden pending verification and trip-type coverage.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "taxi": {
             "label": "RTA Standard Taxi",
@@ -404,7 +462,8 @@
             "luggagePerBag": null,
             "airportOrTollSurcharge": null,
             "minimumFare": 12,
-            "nightFlatSurcharge": 0.5
+            "nightFlatSurcharge": 0.5,
+            "tariffMode": "dubai_road_hail"
           }
         },
         "helpline": {
@@ -428,70 +487,119 @@
     "cities": {
       "singaporeCity": {
         "name": "Singapore",
-        "effectiveFrom": "2024-01-01",
-        "notes": "LTA-regulated metered taxi tariff structure with operator/temporary increment rules; peak periods, ERP tolls, and airport charges vary by time and location. Hidden pending selection of a named taxi operator and correct peak/day rules.",
+        "effectiveFrom": "2026-03-24",
+        "notes": "ComfortDelGro metered taxi classes only. Meter rates include the temporary S$0.01 distance-time increase through 28 February 2027.",
+        "tariffDisclaimer": "Estimate excludes ERP and payment administration fees. Select only the booking, city-area, Changi pickup, or extra-passenger charges confirmed for the trip; select one Changi rate only. Confirm public holidays in Fare Options.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Metered class rates and published surcharge schedules verified against ComfortDelGro's official fare page.",
+          "sources": [
+            {
+              "authority": "ComfortDelGro Taxi",
+              "url": "https://www.cdgtaxi.com.sg/fares/",
+              "scopes": [
+                "vehicle",
+                "base",
+                "distance",
+                "waiting",
+                "night",
+                "time",
+                "surcharges"
+              ]
+            }
+          ]
+        },
         "vehicles": {
-          "standardTaxi": {
-            "label": "Standard Metered Taxi",
+          "hybrid": {
+            "label": "CDG Prius / Ioniq Hybrid",
             "baseFare": 4.6,
             "baseDistance": 1,
-            "perUnitRate": 0.675,
-            "nightMultiplier": 1.5,
+            "perUnitRate": 0.26,
+            "nightMultiplier": 1,
             "nightWindow": "00:00-05:59",
-            "waitingPerMin": 0.36,
-            "slowTrafficPerMin": 0.35,
+            "waitingPerMin": 0.3466666667,
             "luggagePerBag": null,
             "airportOrTollSurcharge": null,
             "tariffs": [
               {
                 "id": "lateNight",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "timeWindow": "00:00-05:59",
                 "multiplier": 1.5
               },
               {
-                "id": "peak_morning",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-                "multiplier": 1.25,
-                "timeWindow": "06:00-09:29"
+                "id": "weekdayMorningPeak",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "06:00-09:29",
+                "excludeHolidays": true,
+                "multiplier": 1.25
               },
               {
-                "id": "peak_evening",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-                "multiplier": 1.25,
-                "timeWindow": "17:00-23:59"
+                "id": "weekendMiddayPeak",
+                "days": ["sat", "sun"],
+                "timeWindow": "10:00-13:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "peak",
+                "timeWindow": "17:00-23:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "publicHolidayPeak",
+                "timeWindows": ["10:00-13:59", "17:00-23:59"],
+                "holidaysOnly": true,
+                "multiplier": 1.25
               },
               {
                 "id": "standard",
-                "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
                 "default": true,
                 "multiplier": 1
               }
             ],
             "surcharges": [
               {
-                "id": "changiAirport",
-                "label": "Changi Airport",
+                "id": "cityArea",
+                "label": "City Area pickup surcharge (eligible trips)",
+                "type": "flat",
+                "amount": 3,
+                "optional": true
+              },
+              {
+                "id": "changiPeak",
+                "label": "Changi Airport pickup surcharge (peak; choose instead of off-peak)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "changiOffPeak",
+                "label": "Changi Airport pickup surcharge (other times; choose instead of peak)",
                 "type": "flat",
                 "amount": 6,
                 "optional": true
               },
               {
-                "id": "erpToll",
-                "label": "ERP / Road Toll",
+                "id": "currentBookingPeak",
+                "label": "Current booking fee (peak period; when applicable)",
                 "type": "flat",
-                "amount": null,
+                "amount": 3.3,
                 "optional": true
-              }
-            ],
-            "distanceSlabs": [
-              {
-                "upTo": 10,
-                "perUnitRate": 0.675
               },
               {
-                "upTo": null,
-                "perUnitRate": 0.771429
+                "id": "currentBookingOther",
+                "label": "Current booking fee (other times; when applicable)",
+                "type": "flat",
+                "amount": 2.3,
+                "optional": true
+              },
+              {
+                "id": "advanceBooking",
+                "label": "Advance booking fee (at least 1 hour; when applicable)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
               }
             ],
             "distanceIncrements": [
@@ -499,21 +607,502 @@
                 "upTo": 10,
                 "distance": 0.4,
                 "unit": "km",
-                "amount": 0.27
+                "amount": 0.26
               },
               {
                 "upTo": null,
                 "distance": 0.35,
                 "unit": "km",
-                "amount": 0.27
+                "amount": 0.26
               }
             ],
             "waitingIncrement": {
               "seconds": 45,
+              "amount": 0.26
+            },
+            "temporaryDistanceRate": {
+              "from": "2026-03-24",
+              "through": "2027-02-28",
               "amount": 0.27
             },
             "currency": "SGD",
-            "currencyDecimals": 2
+            "currencyDecimals": 2,
+            "tariffMode": "singapore_cdg"
+          },
+          "electric": {
+            "label": "CDG Ioniq / Kona / BYD e6 EV",
+            "baseFare": 4.8,
+            "baseDistance": 1,
+            "perUnitRate": 0.26,
+            "nightWindow": "00:00-05:59",
+            "nightMultiplier": 1,
+            "waitingPerMin": 0.3466666667,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "lateNight",
+                "timeWindow": "00:00-05:59",
+                "multiplier": 1.5
+              },
+              {
+                "id": "weekdayMorningPeak",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "06:00-09:29",
+                "excludeHolidays": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "weekendMiddayPeak",
+                "days": ["sat", "sun"],
+                "timeWindow": "10:00-13:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "peak",
+                "timeWindow": "17:00-23:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "publicHolidayPeak",
+                "timeWindows": ["10:00-13:59", "17:00-23:59"],
+                "holidaysOnly": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "standard",
+                "default": true,
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "cityArea",
+                "label": "City Area pickup surcharge (eligible trips)",
+                "type": "flat",
+                "amount": 3,
+                "optional": true
+              },
+              {
+                "id": "changiPeak",
+                "label": "Changi Airport pickup surcharge (peak; choose instead of off-peak)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "changiOffPeak",
+                "label": "Changi Airport pickup surcharge (other times; choose instead of peak)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "currentBookingPeak",
+                "label": "Current booking fee (peak period; when applicable)",
+                "type": "flat",
+                "amount": 3.3,
+                "optional": true
+              },
+              {
+                "id": "currentBookingOther",
+                "label": "Current booking fee (other times; when applicable)",
+                "type": "flat",
+                "amount": 2.3,
+                "optional": true
+              },
+              {
+                "id": "advanceBooking",
+                "label": "Advance booking fee (at least 1 hour; when applicable)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              }
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": 10,
+                "distance": 0.4,
+                "unit": "km",
+                "amount": 0.26
+              },
+              {
+                "upTo": null,
+                "distance": 0.35,
+                "unit": "km",
+                "amount": 0.26
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 45,
+              "amount": 0.26
+            },
+            "temporaryDistanceRate": {
+              "from": "2026-03-24",
+              "through": "2027-02-28",
+              "amount": 0.27
+            },
+            "currency": "SGD",
+            "currencyDecimals": 2,
+            "tariffMode": "singapore_cdg"
+          },
+          "sienta": {
+            "label": "CDG Toyota Sienta Hybrid (6-seater)",
+            "baseFare": 4.8,
+            "baseDistance": 1,
+            "perUnitRate": 0.26,
+            "nightWindow": "00:00-05:59",
+            "nightMultiplier": 1,
+            "waitingPerMin": 0.3466666667,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "lateNight",
+                "timeWindow": "00:00-05:59",
+                "multiplier": 1.5
+              },
+              {
+                "id": "weekdayMorningPeak",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "06:00-09:29",
+                "excludeHolidays": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "weekendMiddayPeak",
+                "days": ["sat", "sun"],
+                "timeWindow": "10:00-13:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "peak",
+                "timeWindow": "17:00-23:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "publicHolidayPeak",
+                "timeWindows": ["10:00-13:59", "17:00-23:59"],
+                "holidaysOnly": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "standard",
+                "default": true,
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "cityArea",
+                "label": "City Area pickup surcharge (eligible trips)",
+                "type": "flat",
+                "amount": 3,
+                "optional": true
+              },
+              {
+                "id": "changiPeak",
+                "label": "Changi Airport pickup surcharge (peak; choose instead of off-peak)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "changiOffPeak",
+                "label": "Changi Airport pickup surcharge (other times; choose instead of peak)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "currentBookingPeak",
+                "label": "Current booking fee (peak period; when applicable)",
+                "type": "flat",
+                "amount": 3.3,
+                "optional": true
+              },
+              {
+                "id": "currentBookingOther",
+                "label": "Current booking fee (other times; when applicable)",
+                "type": "flat",
+                "amount": 2.3,
+                "optional": true
+              },
+              {
+                "id": "advanceBooking",
+                "label": "Advance booking fee (at least 1 hour; when applicable)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "extraPassenger",
+                "label": "Extra passenger surcharge (5th passenger onward)",
+                "type": "flat",
+                "amount": 9,
+                "optional": true
+              }
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": 10,
+                "distance": 0.4,
+                "unit": "km",
+                "amount": 0.26
+              },
+              {
+                "upTo": null,
+                "distance": 0.35,
+                "unit": "km",
+                "amount": 0.26
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 45,
+              "amount": 0.26
+            },
+            "temporaryDistanceRate": {
+              "from": "2026-03-24",
+              "through": "2027-02-28",
+              "amount": 0.27
+            },
+            "currency": "SGD",
+            "currencyDecimals": 2,
+            "tariffMode": "singapore_cdg"
+          },
+          "noah": {
+            "label": "CDG Toyota Noah Hybrid (6-seater)",
+            "baseFare": 5.2,
+            "baseDistance": 1,
+            "perUnitRate": 0.26,
+            "nightWindow": "00:00-05:59",
+            "nightMultiplier": 1,
+            "waitingPerMin": 0.3466666667,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "lateNight",
+                "timeWindow": "00:00-05:59",
+                "multiplier": 1.5
+              },
+              {
+                "id": "weekdayMorningPeak",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "06:00-09:29",
+                "excludeHolidays": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "weekendMiddayPeak",
+                "days": ["sat", "sun"],
+                "timeWindow": "10:00-13:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "peak",
+                "timeWindow": "17:00-23:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "publicHolidayPeak",
+                "timeWindows": ["10:00-13:59", "17:00-23:59"],
+                "holidaysOnly": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "standard",
+                "default": true,
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "cityArea",
+                "label": "City Area pickup surcharge (eligible trips)",
+                "type": "flat",
+                "amount": 3,
+                "optional": true
+              },
+              {
+                "id": "changiPeak",
+                "label": "Changi Airport pickup surcharge (peak; choose instead of off-peak)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "changiOffPeak",
+                "label": "Changi Airport pickup surcharge (other times; choose instead of peak)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "currentBookingPeak",
+                "label": "Current booking fee (peak period; when applicable)",
+                "type": "flat",
+                "amount": 3.3,
+                "optional": true
+              },
+              {
+                "id": "currentBookingOther",
+                "label": "Current booking fee (other times; when applicable)",
+                "type": "flat",
+                "amount": 2.3,
+                "optional": true
+              },
+              {
+                "id": "advanceBooking",
+                "label": "Advance booking fee (at least 1 hour; when applicable)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "extraPassenger",
+                "label": "Extra passenger surcharge (5th passenger onward)",
+                "type": "flat",
+                "amount": 9,
+                "optional": true
+              }
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": 10,
+                "distance": 0.4,
+                "unit": "km",
+                "amount": 0.26
+              },
+              {
+                "upTo": null,
+                "distance": 0.35,
+                "unit": "km",
+                "amount": 0.26
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 45,
+              "amount": 0.26
+            },
+            "temporaryDistanceRate": {
+              "from": "2026-03-24",
+              "through": "2027-02-28",
+              "amount": 0.27
+            },
+            "currency": "SGD",
+            "currencyDecimals": 2,
+            "tariffMode": "singapore_cdg"
+          },
+          "limousine": {
+            "label": "CDG Limousine Cab (metered)",
+            "baseFare": 5.5,
+            "baseDistance": 1,
+            "perUnitRate": 0.38,
+            "nightWindow": "00:00-05:59",
+            "nightMultiplier": 1,
+            "waitingPerMin": 0.5066666667,
+            "luggagePerBag": null,
+            "airportOrTollSurcharge": null,
+            "tariffs": [
+              {
+                "id": "lateNight",
+                "timeWindow": "00:00-05:59",
+                "multiplier": 1.5
+              },
+              {
+                "id": "weekdayMorningPeak",
+                "days": ["mon", "tue", "wed", "thu", "fri"],
+                "timeWindow": "06:00-09:29",
+                "excludeHolidays": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "weekendMiddayPeak",
+                "days": ["sat", "sun"],
+                "timeWindow": "10:00-13:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "peak",
+                "timeWindow": "17:00-23:59",
+                "multiplier": 1.25
+              },
+              {
+                "id": "publicHolidayPeak",
+                "timeWindows": ["10:00-13:59", "17:00-23:59"],
+                "holidaysOnly": true,
+                "multiplier": 1.25
+              },
+              {
+                "id": "standard",
+                "default": true,
+                "multiplier": 1
+              }
+            ],
+            "surcharges": [
+              {
+                "id": "cityArea",
+                "label": "City Area pickup surcharge (eligible trips)",
+                "type": "flat",
+                "amount": 3,
+                "optional": true
+              },
+              {
+                "id": "changiPeak",
+                "label": "Changi Airport pickup surcharge (peak; choose instead of off-peak)",
+                "type": "flat",
+                "amount": 8,
+                "optional": true
+              },
+              {
+                "id": "changiOffPeak",
+                "label": "Changi Airport pickup surcharge (other times; choose instead of peak)",
+                "type": "flat",
+                "amount": 6,
+                "optional": true
+              },
+              {
+                "id": "limousineCurrentBooking",
+                "label": "Limousine current booking fee (when applicable)",
+                "type": "flat",
+                "amount": 10,
+                "optional": true
+              },
+              {
+                "id": "advanceBooking",
+                "label": "Advance booking fee (at least 1 hour)",
+                "type": "flat",
+                "amount": 18,
+                "optional": true
+              }
+            ],
+            "distanceIncrements": [
+              {
+                "upTo": 10,
+                "distance": 0.4,
+                "unit": "km",
+                "amount": 0.38
+              },
+              {
+                "upTo": null,
+                "distance": 0.35,
+                "unit": "km",
+                "amount": 0.38
+              }
+            ],
+            "waitingIncrement": {
+              "seconds": 45,
+              "amount": 0.38
+            },
+            "temporaryDistanceRate": {
+              "from": "2026-03-24",
+              "through": "2027-02-28",
+              "amount": 0.39
+            },
+            "currency": "SGD",
+            "currencyDecimals": 2,
+            "tariffMode": "singapore_cdg"
           }
         },
         "helpline": {
@@ -524,7 +1113,7 @@
           "emergency": "999",
           "portal": "https://www.lta.gov.sg"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 2
@@ -538,7 +1127,12 @@
       "bangkok": {
         "name": "Bangkok",
         "effectiveFrom": "2023-01-13",
-        "notes": "Department of Land Transport (DLT) official slab-based taxi meter tariff. Starting fare is vehicle-class specific; 40 THB class is not modeled.",
+        "notes": "The configured DLT schedule uses the 35 THB vehicle class; the 40 THB class is not modeled, and the 2023 tariff data has not been verified as current for 2026. Hidden until the current effective schedule and class-specific fares are confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "taxi": {
             "label": "Standard Sedan Metered Taxi (35 THB flag-fall)",
@@ -587,7 +1181,7 @@
           "emergency": "191",
           "portal": "https://www.dlt.go.th"
         },
-        "visible": true
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -602,6 +1196,12 @@
         "name": "Tokyo (23 Wards)",
         "effectiveFrom": "2026-04-20",
         "notes": "MLIT / Kanto Transport Bureau tariff revised 20 April 2026: ¥500 first 1.0 km, ¥100 per 232m, ¥100 per 85s waiting/slow traffic, plus 20% night surcharge (22:00-05:00).",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28",
+          "note": "The complete current official tariff, including all applicable meter components and conditional charges, was not independently confirmed in this review. Existing rates are retained as estimates."
+        },
         "vehicles": {
           "taxi": {
             "label": "Standard Tokyo Taxi",
@@ -638,7 +1238,7 @@
           "emergency": "110",
           "portal": "https://www.tokyo-tc.or.jp"
         },
-        "visible": true
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -652,17 +1252,44 @@
       "london": {
         "name": "London",
         "effectiveFrom": "2026-04-25",
-        "notes": "Transport for London (TfL) Black Cab Tariff card effective 25 April 2026. Minimum £4.40; Tariff 1/2/3 time-of-day multipliers and airport rank/drop-off charges apply where applicable. Hidden until simultaneous distance/time metering and tariff switching are implemented.",
+        "notes": "TfL 2026 black-cab tariff: £4.40 initial fare; 20p increments use the applicable distance or low-speed time rate. The fare estimate records tariff periods during a Live Meter trip.",
+        "tariffDisclaimer": "Estimate only: route estimates distribute distance evenly over time; Live Meter relies on GPS sampling, so both may differ from the licensed taximeter. Confirm public holidays and eligible Christmas/New Year dates in Fare Options. Phone, app and online bookings may add up to £2, not included.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Rates, increments and tariff periods verified against TfL's 2026 fare order and fare card.",
+          "sources": [
+            {
+              "authority": "Transport for London",
+              "url": "https://tfl.gov.uk/how-to-pay/check-travel-costs/taxi-fares/tariffs",
+              "scopes": [
+                "vehicle",
+                "base",
+                "distance",
+                "waiting",
+                "night",
+                "time",
+                "surcharges"
+              ]
+            },
+            {
+              "authority": "Transport for London",
+              "url": "https://content.tfl.gov.uk/taxi-fare-card-2026.pdf",
+              "scopes": ["base", "surcharges"]
+            }
+          ]
+        },
         "vehicles": {
           "blackCab": {
             "label": "London Black Cab (Hackney Carriage)",
             "baseFare": 4.4,
-            "baseDistance": 0.15,
-            "perUnitRate": 3.4,
-            "nightMultiplier": 1.25,
+            "baseDistance": 0,
+            "perUnitRate": 0,
+            "nightMultiplier": 1,
             "nightWindow": "22:00-05:00",
-            "waitingPerMin": 0.65,
-            "slowTrafficPerMin": 0.65,
+            "waitingPerMin": 0,
+            "slowTrafficPerMin": null,
             "luggagePerBag": null,
             "airportOrTollSurcharge": null,
             "minimumFare": 4.4,
@@ -670,26 +1297,22 @@
               {
                 "id": "tariff3",
                 "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
-                "timeWindow": "22:00-04:59",
-                "multiplier": 1.25
+                "timeWindow": "22:00-04:59"
               },
               {
                 "id": "tariff2",
                 "days": ["sat", "sun"],
-                "timeWindow": "05:00-21:59",
-                "multiplier": 1.15
+                "timeWindow": "05:00-21:59"
               },
               {
                 "id": "tariff2_weekday",
                 "days": ["mon", "tue", "wed", "thu", "fri"],
-                "timeWindow": "20:00-21:59",
-                "multiplier": 1.15
+                "timeWindow": "20:00-21:59"
               },
               {
                 "id": "tariff1",
                 "days": ["mon", "tue", "wed", "thu", "fri"],
-                "timeWindow": "05:00-19:59",
-                "multiplier": 1
+                "timeWindow": "05:00-19:59"
               }
             ],
             "surcharges": [
@@ -713,8 +1336,16 @@
                 "type": "flat",
                 "amount": 6,
                 "optional": true
+              },
+              {
+                "id": "christmasNewYear",
+                "label": "Christmas/New Year supplement (eligible 2026/27 dates only)",
+                "type": "flat",
+                "amount": 4,
+                "optional": true
               }
-            ]
+            ],
+            "tariffMode": "london_tfl"
           }
         },
         "helpline": {
@@ -725,7 +1356,7 @@
           "emergency": "999",
           "portal": "https://tfl.gov.uk/modes/taxis-and-minicabs"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 2
@@ -740,6 +1371,12 @@
         "name": "New York City",
         "effectiveFrom": "2022-12-19",
         "notes": "NYC TLC Yellow Cab regulated meter rate + overnight/rush-hour/improvement/congestion surcharges where applicable. Initial $3 flag fall does not include a free 0.2 mile.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Standard NYC TLC metered fare schedule confirmed."
+        },
         "vehicles": {
           "yellowCab": {
             "label": "NYC Yellow Medallion Cab",
@@ -841,6 +1478,12 @@
         "name": "Berlin",
         "effectiveFrom": "2022-07-01",
         "notes": "Berlin Senate regulated Taxitarif (slab-based per-km + waiting time); BER airport pickup and bulky luggage surcharges apply conditionally.",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Berlin regulated slab tariff confirmed."
+        },
         "vehicles": {
           "taxi": {
             "label": "Regulated Berlin Taxi",
@@ -908,7 +1551,12 @@
       "kathmandu": {
         "name": "Kathmandu",
         "effectiveFrom": "2026-04-11",
-        "notes": "Bagmati Province April 2026 reported tariff: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (up to 30 mins). Hidden until official meter tariff and night increments are validated.",
+        "notes": "Reported Bagmati Province April 2026 rates: NPR 58 flag-down; NPR 12 per started 200m daytime, NPR 17 per started 200m 9 PM-4 AM; NPR 1/min waiting (up to 30 mins). The official notice found does not establish a current taxi-meter tariff; hidden until meter applicability and all increments are confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "taxi": {
             "label": "Metered Taxi",
@@ -955,7 +1603,12 @@
         "name": "Kuala Lumpur",
         "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Indicative APAD-regulated budget metered taxi baseline (RM3 first km, RM1.25/km thereafter, 50% midnight surcharge); verify current operator/tariff applicability.",
+        "notes": "Indicative budget-taxi figures only: RM3 first km, RM1.25/km thereafter, 50% midnight surcharge. The APAD material located does not establish that these are the current applicable metered rates or waiting increments; hidden until a current official/operator tariff is confirmed.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "budgetTaxi": {
             "label": "Budget Metered Taxi",
@@ -992,7 +1645,12 @@
         "name": "Lisbon",
         "effectiveFrom": "2026-12-01",
         "visible": false,
-        "notes": "Legacy municipal meter baseline shown as indicative estimate; Portugal's Oct 2026 distance-plus-time tariff rules may adjust live meter totals. Hidden: 2026 duration-based tariff fields are not configured.",
+        "notes": "The supplied AMT materials are dated October/November 2026 and describe 2027 national reference/transitional fares, not a current Lisbon-specific tariff. Hidden until current local distance/time rates and airport eligibility are verified.",
+        "verification": {
+          "status": "unverified",
+          "verified": false,
+          "checkedAt": "2026-12-28"
+        },
         "vehicles": {
           "taxi": {
             "label": "Lisbon Taxi",
@@ -1041,6 +1699,12 @@
         "effectiveFrom": "2026-12-01",
         "visible": true,
         "notes": "City of Toronto municipal metered taxi baseline: C$4.25 first 143m, C$0.25 per 143m, C$0.25 per 29s waiting (Pearson flat zones excluded).",
+        "verification": {
+          "status": "verified",
+          "verified": true,
+          "checkedAt": "2026-12-28",
+          "note": "Municipal meter baseline confirmed for Dec 2026 review."
+        },
         "vehicles": {
           "taxi": {
             "label": "Municipal Taxicab",
