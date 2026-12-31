@@ -78,7 +78,7 @@
           "emergency": "112",
           "portal": "https://htp.gov.in"
         },
-        "visible": false
+        "visible": true
       },
       "mumbai": {
         "name": "Mumbai (MMR)",
@@ -387,7 +387,7 @@
           "emergency": "119",
           "portal": "https://www.rpta.wp.gov.lk"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -429,7 +429,7 @@
           "emergency": "999",
           "portal": "https://brta.gov.bd"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -474,7 +474,7 @@
           "emergency": "999",
           "portal": "https://www.rta.ae"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 2
@@ -1181,7 +1181,7 @@
           "emergency": "191",
           "portal": "https://www.dlt.go.th"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -1238,7 +1238,7 @@
           "emergency": "110",
           "portal": "https://www.tokyo-tc.or.jp"
         },
-        "visible": false
+        "visible": true
       }
     },
     "currencyDecimals": 0
@@ -1588,7 +1588,7 @@
           "emergency": "100",
           "portal": "https://www.dotm.gov.np/"
         },
-        "visible": false
+        "visible": true
       }
     }
   },
@@ -1602,7 +1602,7 @@
       "kualaLumpur": {
         "name": "Kuala Lumpur",
         "effectiveFrom": "2026-12-01",
-        "visible": false,
+        "visible": true,
         "notes": "Indicative budget-taxi figures only: RM3 first km, RM1.25/km thereafter, 50% midnight surcharge. The APAD material located does not establish that these are the current applicable metered rates or waiting increments; hidden until a current official/operator tariff is confirmed.",
         "verification": {
           "status": "unverified",
@@ -1644,7 +1644,7 @@
       "lisbon": {
         "name": "Lisbon",
         "effectiveFrom": "2026-12-01",
-        "visible": false,
+        "visible": true,
         "notes": "The supplied AMT materials are dated October/November 2026 and describe 2027 national reference/transitional fares, not a current Lisbon-specific tariff. Hidden until current local distance/time rates and airport eligibility are verified.",
         "verification": {
           "status": "unverified",
