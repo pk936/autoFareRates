@@ -78,7 +78,7 @@
           "emergency": "112",
           "portal": "https://htp.gov.in"
         },
-        "visible": true
+        "visible": false
       },
       "mumbai": {
         "name": "Mumbai (MMR)",
@@ -387,7 +387,7 @@
           "emergency": "119",
           "portal": "https://www.rpta.wp.gov.lk"
         },
-        "visible": true
+        "visible": false
       }
     },
     "currencyDecimals": 0
@@ -1644,7 +1644,7 @@
       "lisbon": {
         "name": "Lisbon",
         "effectiveFrom": "2026-12-01",
-        "visible": true,
+        "visible": false,
         "notes": "The supplied AMT materials are dated October/November 2026 and describe 2027 national reference/transitional fares, not a current Lisbon-specific tariff. Hidden until current local distance/time rates and airport eligibility are verified.",
         "verification": {
           "status": "unverified",
